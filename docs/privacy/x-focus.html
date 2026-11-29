@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X Focus — Política de privacidad / Privacy Policy</title>
+  <meta name="description" content="Política de privacidad de X Focus: solo guarda el estado de los laterales y el ancho en el almacenamiento local. Sin red, cuentas, analítica ni telemetría.">
+  <link rel="icon" href="../assets/x-focus.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido / Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h6v6H4V3Zm10 0h6v6h-6V3ZM4 13h6v8H4v-8Zm10 0h6v8h-6v-8Z"/></svg>
+        </span>
+        <span>Open Extensions <small>X Focus · Privacy</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal / Main">
+        <a href="../#extensiones"><span class="lang-es">Extensiones</span><span class="lang-en">Extensions</span></a>
+        <a href="../extensions/x-focus.html"><span class="lang-es">Ficha</span><span class="lang-en">Details</span></a>
+        <a href="https://github.com/SergioXp/extensions" target="_blank" rel="noopener">GitHub ↗</a>
+        <span class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn" type="button" data-set-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap policy-page">
+    <div class="policy-shell">
+      <div class="policy-head">
+        <nav class="breadcrumb" aria-label="Migas de pan / Breadcrumb">
+          <a href="../">Open Extensions</a><span>/</span><a href="../extensions/x-focus.html">X Focus</a><span>/</span><span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span>
+        </nav>
+        <h1><span class="lang-es">Privacidad de X Focus</span><span class="lang-en">X Focus Privacy Policy</span></h1>
+        <p><span class="lang-es">Última revisión: 29 de noviembre de 2026 · Versión 1.2.0</span><span class="lang-en">Last reviewed: November 29, 2026 · Version 1.2.0</span></p>
+      </div>
+
+      <article class="policy">
+        <section class="policy-lang" lang="es">
+          <h2>Resumen</h2>
+          <p>X Focus no recoge, transmite ni vende datos. No tiene servidores, cuentas, analítica, telemetría ni publicidad. Todo lo que necesita para recordar tu configuración se queda en el almacenamiento local de tu navegador.</p>
+
+          <h3>Qué guarda</h3>
+          <ul>
+            <li>Si la barra lateral izquierda está visible u oculta.</li>
+            <li>Si la barra lateral derecha está visible u oculta.</li>
+            <li>El ancho elegido para la columna central: <span class="code-inline">Original</span> o un porcentaje entre 50% y 100%.</li>
+          </ul>
+          <p>Se guardan bajo la clave <span class="code-inline">xf-state-v1</span> en <span class="code-inline">chrome.storage.local</span>. No se guardan posts, mensajes, búsquedas, imágenes, cookies ni datos de la cuenta.</p>
+
+          <h3>Qué no hace</h3>
+          <ul>
+            <li>No hace peticiones de red ni se conecta a servidores de X, de terceros o propios.</li>
+            <li>No lee el contenido de la página: solo consulta selectores de estructura para ocultar columnas y medir su ancho.</li>
+            <li>No usa cookies, almacenamiento remoto, analítica ni publicidad.</li>
+            <li>No modifica la cuenta, las publicaciones ni la configuración de X.</li>
+          </ul>
+
+          <h3>Dónde se ejecuta</h3>
+          <p>El content script se inyecta únicamente en <span class="code-inline">x.com</span> y <span class="code-inline">twitter.com</span>, el permiso mínimo para que la extensión pueda cambiar la interfaz. No se ejecuta en otras webs.</p>
+
+          <h3>Permisos</h3>
+          <p>La extensión declara un solo permiso: <span class="code-inline">storage</span>, para recordar los tres valores anteriores. No pide acceso a pestañas, historial, portapapeles, ubicación ni credenciales.</p>
+
+          <h3>Conservación y control</h3>
+          <p>Los datos permanecen en tu navegador hasta que borres los datos de la extensión o la desinstales. Al desinstalarla, Chrome elimina su almacenamiento local. No hay copia en ningún servidor.</p>
+
+          <h3>Cambios</h3>
+          <p>Si una versión futura cambia lo que se guarda o se transmite, esta página se actualizará antes de publicar esa versión. La fecha de revisión y la versión aparecen arriba.</p>
+
+          <h3>Contacto</h3>
+          <p>Para dudas o para reportar un problema: <a href="https://github.com/SergioXp/extensions/issues">github.com/SergioXp/extensions/issues</a>.</p>
+        </section>
+
+        <section class="policy-lang" lang="en">
+          <h2>Summary</h2>
+          <p>X Focus collects, transmits and sells no data. It has no servers, accounts, analytics, telemetry or advertising. Everything it needs to remember your settings stays in your browser's local storage.</p>
+
+          <h3>What it stores</h3>
+          <ul>
+            <li>Whether the left sidebar is visible or hidden.</li>
+            <li>Whether the right sidebar is visible or hidden.</li>
+            <li>The chosen width for the central column: <span class="code-inline">Original</span> or a percentage from 50% to 100%.</li>
+          </ul>
+          <p>These values are stored under the <span class="code-inline">xf-state-v1</span> key in <span class="code-inline">chrome.storage.local</span>. No posts, messages, searches, images, cookies or account data are stored.</p>
+
+          <h3>What it does not do</h3>
+          <ul>
+            <li>It makes no network requests and connects to no X, third-party or project servers.</li>
+            <li>It does not read page content: it only queries structural selectors to hide columns and measure width.</li>
+            <li>It uses no cookies, remote storage, analytics or advertising.</li>
+            <li>It does not change your account, posts or X settings.</li>
+          </ul>
+
+          <h3>Where it runs</h3>
+          <p>The content script is injected only on <span class="code-inline">x.com</span> and <span class="code-inline">twitter.com</span>, the minimum permission needed to change the interface. It does not run on any other website.</p>
+
+          <h3>Permissions</h3>
+          <p>The extension declares a single permission: <span class="code-inline">storage</span>, used to remember the three values above. It does not request tabs, history, clipboard, location or credentials.</p>
+
+          <h3>Retention and control</h3>
+          <p>Data stays in your browser until you clear the extension's data or uninstall it. Uninstalling it makes Chrome remove its local storage. There is no copy on any server.</p>
+
+          <h3>Changes</h3>
+          <p>If a future version changes what is stored or transmitted, this page will be updated before that version is published. The review date and version appear above.</p>
+
+          <h3>Contact</h3>
+          <p>Questions or bug reports: <a href="https://github.com/SergioXp/extensions/issues">github.com/SergioXp/extensions/issues</a>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Sergio González Hidalgo · <a href="../">Open Extensions</a></p>
+      <p><span class="lang-es">Proyecto personal. No afiliado a X Corp.</span><span class="lang-en">Personal project. Not affiliated with X Corp.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

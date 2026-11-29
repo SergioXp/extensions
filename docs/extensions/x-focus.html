@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X Focus — solo el timeline de X, con el ancho que elijas</title>
+  <meta name="description" content="X Focus oculta las barras laterales de X, deja solo la columna central y permite ajustar su ancho. Extensión de Chrome de código abierto, sin backend ni telemetría.">
+  <meta property="og:title" content="X Focus — solo el timeline de X">
+  <meta property="og:description" content="Oculta los laterales de X y elige el ancho del timeline. Código abierto, sin backend ni telemetría.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sergioxp.github.io/extensions/extensions/x-focus.html">
+  <link rel="icon" href="../assets/x-focus.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido / Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h6v6H4V3Zm10 0h6v6h-6V3ZM4 13h6v8H4v-8Zm10 0h6v8h-6v-8Z"/></svg>
+        </span>
+        <span>Open Extensions <small>X Focus</small></span>
+      </a>
+      <nav class="nav" aria-label="Principal / Main">
+        <a href="../#extensiones"><span class="lang-es">Extensiones</span><span class="lang-en">Extensions</span></a>
+        <a href="../#anadir"><span class="lang-es">Cómo añadir</span><span class="lang-en">Add one</span></a>
+        <a href="https://github.com/SergioXp/extensions" target="_blank" rel="noopener">GitHub ↗</a>
+        <span class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn" type="button" data-set-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap detail-page">
+    <nav class="breadcrumb" aria-label="Migas de pan / Breadcrumb">
+      <a href="../">Open Extensions</a><span>/</span><a href="../#extensiones"><span class="lang-es">Extensiones</span><span class="lang-en">Extensions</span></a><span>/</span><span>X Focus</span>
+    </nav>
+
+    <section class="detail-hero">
+      <div>
+        <div class="detail-title">
+          <img src="../assets/x-focus.png" width="68" height="68" alt="">
+          <div>
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>
+              <span class="lang-es">X / Twitter · interfaz</span>
+              <span class="lang-en">X / Twitter · interface</span>
+            </p>
+            <h1>X Focus</h1>
+          </div>
+        </div>
+
+        <p class="lede lang-es">Quita las dos barras laterales de X y deja solo el timeline. Cuando quieras más espacio, elige el ancho: 75%, 100% o el que necesites.</p>
+        <p class="lede lang-en">Remove both X sidebars and keep only the timeline. When you need more room, choose the width: 75%, 100% or whatever works for you.</p>
+
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.2.0/x-focus-1.2.0.zip">
+            <span class="lang-es">Descargar ZIP</span><span class="lang-en">Download ZIP</span> ↓
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/tree/main/extensions/x-focus" target="_blank" rel="noopener">
+            <span class="lang-es">Código fuente</span><span class="lang-en">Source code</span> ↗
+          </a>
+          <a class="btn btn-secondary" href="../privacy/x-focus.html">
+            <span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span>
+          </a>
+        </div>
+      </div>
+
+      <aside class="detail-side">
+        <h2><span class="lang-es">La ficha, en corto</span><span class="lang-en">The short version</span></h2>
+        <dl class="detail-facts">
+          <div><dt><span class="lang-es">Estado</span><span class="lang-en">Status</span></dt><dd><span class="fact-pill">v1.2.0</span></dd></div>
+          <div><dt>Chrome</dt><dd>123+ · MV3</dd></div>
+          <div><dt><span class="lang-es">Categoría</span><span class="lang-en">Category</span></dt><dd>X / Twitter</dd></div>
+          <div><dt><span class="lang-es">Permisos</span><span class="lang-en">Permissions</span></dt><dd><span class="code-inline">storage</span></dd></div>
+          <div><dt><span class="lang-es">Red</span><span class="lang-en">Network</span></dt><dd><span class="lang-es">Ninguna</span><span class="lang-en">None</span></dd></div>
+          <div><dt><span class="lang-es">Licencia</span><span class="lang-en">License</span></dt><dd>MIT</dd></div>
+        </dl>
+        <p class="detail-note"><span class="lang-es">Código abierto. Todavía no está publicada en la Chrome Web Store: se instala desde el ZIP o desde el código.</span><span class="lang-en">Open source. Not on the Chrome Web Store yet: install it from the ZIP or the source.</span></p>
+      </aside>
+    </section>
+
+    <section class="detail-section">
+      <div class="lang-es">
+        <h2>Qué hace</h2>
+        <p>X está pensado para tres columnas. X Focus está pensado para leer el timeline sin que las otras dos ocupen sitio. Todo ocurre en tu navegador: no hay cuenta, servidor ni peticiones a X.</p>
+        <div class="detail-grid">
+          <article class="detail-card"><h3>Dos laterales fuera</h3><p>Oculta la navegación izquierda y la columna derecha. Al instalar, las dos empiezan ocultas.</p></article>
+          <article class="detail-card"><h3>Tiradores en los bordes</h3><p>Un <span class="code-inline">&gt;</span> a la izquierda y un <span class="code-inline">&lt;</span> a la derecha permiten recuperar cada lateral sin buscar ajustes.</p></article>
+          <article class="detail-card"><h3>100% por defecto</h3><p>Con los dos laterales ocultos, el timeline ocupa todo el ancho. Se acabó la columna de 600 px con un hueco enorme al lado.</p></article>
+          <article class="detail-card"><h3>75%, 100% o a medida</h3><p>El botón <strong>Ancho</strong> ofrece presets y un slider de 50% a 100%. El porcentaje se calcula sobre el espacio libre.</p></article>
+          <article class="detail-card"><h3>Un lateral abierto</h3><p>Si recuperas uno, el centro sigue ocupando el resto del espacio. Con los dos abiertos vuelve al layout normal de X.</p></article>
+          <article class="detail-card"><h3>Original y persistencia</h3><p><strong>Original</strong> devuelve los 600 px centrados. El estado de cada lado y el ancho se guardan en el navegador.</p></article>
+        </div>
+      </div>
+      <div class="lang-en">
+        <h2>What it does</h2>
+        <p>X is designed for three columns. X Focus is designed to read the timeline without the other two taking up space. Everything happens in your browser: no account, server or requests to X.</p>
+        <div class="detail-grid">
+          <article class="detail-card"><h3>Both sidebars gone</h3><p>Hides the left navigation and the right column. Both start hidden after installation.</p></article>
+          <article class="detail-card"><h3>Edge handles</h3><p>A <span class="code-inline">&gt;</span> on the left and a <span class="code-inline">&lt;</span> on the right bring each sidebar back without hunting through settings.</p></article>
+          <article class="detail-card"><h3>100% by default</h3><p>With both sidebars hidden, the timeline uses the full width. No more 600 px column with a huge empty gap beside it.</p></article>
+          <article class="detail-card"><h3>75%, 100% or custom</h3><p>The <strong>Width</strong> button offers presets and a 50%–100% slider. The percentage is calculated from the free space.</p></article>
+          <article class="detail-card"><h3>One sidebar open</h3><p>If you bring one back, the center still uses the remaining space. With both open it returns to X's normal layout.</p></article>
+          <article class="detail-card"><h3>Original and persistence</h3><p><strong>Original</strong> restores X's 600 px, centered. Each side's state and the width are stored in the browser.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section" id="capturas">
+      <div class="lang-es"><h2>Capturas</h2><p>La maqueta local incluida en el repositorio, con contenido inventado y sin datos de ninguna cuenta. No son capturas de una sesión real de X.</p></div>
+      <div class="lang-en"><h2>Screenshots</h2><p>The local demo included in the repository, with made-up content and no account data. These are not screenshots of a real X session.</p></div>
+      <div class="shot-grid">
+        <figure class="shot shot-wide">
+          <a href="../assets/screenshots/x-focus/01-timeline-100.png" target="_blank" rel="noopener"><img src="../assets/screenshots/x-focus/01-timeline-100.png" width="1388" height="900" alt="X Focus: timeline a todo el ancho con los dos laterales ocultos"></a>
+          <figcaption><strong><span class="lang-es">100% por defecto</span><span class="lang-en">100% by default</span></strong><span class="lang-es">Los dos laterales ocultos y la columna central ocupando todo el ancho.</span><span class="lang-en">Both sidebars hidden and the central column using the full width.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="../assets/screenshots/x-focus/02-width-menu.png" target="_blank" rel="noopener"><img src="../assets/screenshots/x-focus/02-width-menu.png" width="1388" height="900" loading="lazy" alt="X Focus: menú Ancho con los presets Original, 75% y 100% y el slider"></a>
+          <figcaption><strong><span class="lang-es">El control de ancho</span><span class="lang-en">The width control</span></strong><span class="lang-es">Presets, slider y el valor exacto que se está aplicando.</span><span class="lang-en">Presets, slider and the exact value being applied.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="../assets/screenshots/x-focus/03-one-sidebar.png" target="_blank" rel="noopener"><img src="../assets/screenshots/x-focus/03-one-sidebar.png" width="1388" height="900" loading="lazy" alt="X Focus: un lateral visible y el timeline ocupando el espacio libre"></a>
+          <figcaption><strong><span class="lang-es">Con un lateral abierto</span><span class="lang-en">With one sidebar open</span></strong><span class="lang-es">El centro ocupa el espacio libre y el lateral conserva su sitio.</span><span class="lang-en">The center uses the free space and the sidebar keeps its place.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="lang-es">
+        <h2>Instalar</h2>
+        <p>No hay build ni dependencias. Sirve cualquier Chrome de escritorio 123 o superior; también debería funcionar en navegadores basados en Chromium que acepten extensiones MV3.</p>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <h3>Desde el ZIP</h3>
+            <p>Descarga el ZIP, descomprímelo y carga la carpeta descomprimida como extensión. El <span class="code-inline">manifest.json</span> debe quedar en la raíz de esa carpeta.</p>
+          </article>
+          <article class="detail-card">
+            <h3>Desde el código</h3>
+            <p>Clona el repositorio y elige <span class="code-inline">extensions/x-focus/</span> en <strong>Cargar descomprimida</strong>. Recarga la extensión después de cada cambio.</p>
+          </article>
+        </div>
+        <ol class="step-list">
+          <li><span class="lang-es">Abre <span class="code-inline">chrome://extensions</span> y activa el <strong>modo de desarrollador</strong>.</span><span class="lang-en">Open <span class="code-inline">chrome://extensions</span> and enable <strong>developer mode</strong>.</span></li>
+          <li><span class="lang-es">Pulsa <strong>Cargar descomprimida</strong> y elige la carpeta que contiene el manifest.</span><span class="lang-en">Click <strong>Load unpacked</strong> and choose the folder containing the manifest.</span></li>
+          <li><span class="lang-es">Entra en <span class="code-inline">x.com</span>. Los dos laterales aparecerán ocultos y el centro al 100%.</span><span class="lang-en">Open <span class="code-inline">x.com</span>. Both sidebars start hidden and the center at 100%.</span></li>
+        </ol>
+        <pre class="code-block">git clone https://github.com/SergioXp/extensions.git
+# chrome://extensions → Cargar descomprimida → extensions/extensions/x-focus</pre>
+      </div>
+      <div class="lang-en">
+        <h2>Install</h2>
+        <p>No build and no dependencies. Any desktop Chrome 123+ should work; other Chromium-based browsers that accept MV3 extensions should work too.</p>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <h3>From the ZIP</h3>
+            <p>Download and unzip the release, then load the unzipped folder as an extension. <span class="code-inline">manifest.json</span> must be at that folder's root.</p>
+          </article>
+          <article class="detail-card">
+            <h3>From source</h3>
+            <p>Clone the repository and choose <span class="code-inline">extensions/x-focus/</span> in <strong>Load unpacked</strong>. Reload the extension after each change.</p>
+          </article>
+        </div>
+        <ol class="step-list">
+          <li><span class="lang-es">Abre <span class="code-inline">chrome://extensions</span> y activa el <strong>modo de desarrollador</strong>.</span><span class="lang-en">Open <span class="code-inline">chrome://extensions</span> and enable <strong>developer mode</strong>.</span></li>
+          <li><span class="lang-es">Pulsa <strong>Cargar descomprimida</strong> y elige la carpeta que contiene el manifest.</span><span class="lang-en">Click <strong>Load unpacked</strong> and choose the folder containing the manifest.</span></li>
+          <li><span class="lang-es">Entra en <span class="code-inline">x.com</span>. Los dos laterales aparecerán ocultos y el centro al 100%.</span><span class="lang-en">Open <span class="code-inline">x.com</span>. Both sidebars start hidden and the center at 100%.</span></li>
+        </ol>
+        <pre class="code-block">git clone https://github.com/SergioXp/extensions.git
+# chrome://extensions → Load unpacked → extensions/extensions/x-focus</pre>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="lang-es">
+        <h2>Cómo funciona</h2>
+        <p>Un content script observa la página de X y alterna clases en el elemento raíz. El CSS oculta los laterales con los selectores públicos de X y centra la rama que contiene <span class="code-inline">primaryColumn</span>. El ancho se mide en píxeles sobre el espacio disponible para que el lateral visible nunca se solape.</p>
+        <div class="detail-grid">
+          <article class="detail-card"><h3>Sin red</h3><p>No hay <span class="code-inline">fetch</span>, backend, cookies, analítica ni permisos de la cuenta. El content script solo se inyecta en <span class="code-inline">x.com</span> y <span class="code-inline">twitter.com</span>.</p></article>
+          <article class="detail-card"><h3>Tres valores locales</h3><p>La clave <span class="code-inline">xf-state-v1</span> guarda si cada lateral está visible y el ancho elegido. Nada más sale del navegador.</p></article>
+          <article class="detail-card"><h3>Depende del DOM de X</h3><p>Si X cambia sus <span class="code-inline">data-testid</span> o la estructura de columnas, habrá que actualizar los selectores.</p></article>
+          <article class="detail-card"><h3>Pruebas y límites</h3><p>La demo local y la checklist de <span class="code-inline">TESTING.md</span> cubren 75%, 100%, Original, un lateral abierto, recarga y resize.</p></article>
+        </div>
+      </div>
+      <div class="lang-en">
+        <h2>How it works</h2>
+        <p>A content script watches the X page and toggles classes on the root element. CSS hides the sidebars using X's public selectors and centers the branch containing <span class="code-inline">primaryColumn</span>. Width is measured in pixels against the available space so the visible sidebar never overlaps.</p>
+        <div class="detail-grid">
+          <article class="detail-card"><h3>No network</h3><p>No <span class="code-inline">fetch</span>, backend, cookies, analytics or account permissions. The content script only runs on <span class="code-inline">x.com</span> and <span class="code-inline">twitter.com</span>.</p></article>
+          <article class="detail-card"><h3>Three local values</h3><p>The <span class="code-inline">xf-state-v1</span> key stores whether each sidebar is visible and the chosen width. Nothing else leaves the browser.</p></article>
+          <article class="detail-card"><h3>Depends on X's DOM</h3><p>If X changes its <span class="code-inline">data-testid</span> values or column structure, the selectors will need an update.</p></article>
+          <article class="detail-card"><h3>Tests and limits</h3><p>The local demo and <span class="code-inline">TESTING.md</span> cover 75%, 100%, Original, one open sidebar, reload and resize.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-callout">
+      <div class="lang-es"><h2>Privacidad y límites</h2><p>X Focus no recoge ni transmite datos. Solo guarda el estado de los laterales y el ancho en el almacenamiento local. No está afiliado a X Corp. y puede dejar de funcionar si X cambia su interfaz.</p></div>
+      <div class="lang-en"><h2>Privacy and limits</h2><p>X Focus collects and transmits no data. It only stores sidebar state and width in local storage. It is not affiliated with X Corp. and may stop working if X changes its interface.</p></div>
+      <div class="detail-actions">
+        <a class="btn btn-secondary" href="../privacy/x-focus.html"><span class="lang-es">Leer la política</span><span class="lang-en">Read the policy</span></a>
+        <a class="btn btn-secondary" href="../#extensiones"><span class="lang-es">Volver al catálogo</span><span class="lang-en">Back to the catalog</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Sergio González Hidalgo · <a href="../">Open Extensions</a></p>
+      <p><span class="lang-es">Proyecto personal. No afiliado a X Corp.</span><span class="lang-en">Personal project. Not affiliated with X Corp.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

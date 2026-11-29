@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Extensions — herramientas de navegador, código abierto</title>
+  <meta name="description" content="Catálogo abierto de extensiones de navegador. Herramientas pequeñas, documentadas y con permisos explícitos. Código fuente en GitHub.">
+  <meta property="og:title" content="Open Extensions — herramientas de navegador, código abierto">
+  <meta property="og:description" content="Un catálogo de extensiones pequeñas y documentadas. Empieza por X Focus, para quedarte solo con el timeline de X.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sergioxp.github.io/extensions/">
+  <link rel="icon" href="assets/x-focus.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido / Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h6v6H4V3Zm10 0h6v6h-6V3ZM4 13h6v8H4v-8Zm10 0h6v8h-6v-8Z"/></svg>
+        </span>
+        <span>
+          Open Extensions
+          <small>Sergio González Hidalgo</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Principal / Main">
+        <a href="#extensiones"><span class="lang-es">Extensiones</span><span class="lang-en">Extensions</span></a>
+        <a href="#anadir"><span class="lang-es">Cómo añadir</span><span class="lang-en">Add one</span></a>
+        <a href="https://github.com/SergioXp/extensions" target="_blank" rel="noopener">GitHub ↗</a>
+        <span class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn" type="button" data-set-lang="es" aria-pressed="true">ES</button>
+          <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero hero-grid" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="lang-es">Código abierto · Chrome y compatibles</span>
+            <span class="lang-en">Open source · Chrome and compatible browsers</span>
+          </p>
+
+          <h1 id="hero-title">
+            <span class="lang-es">Extensiones pequeñas, <span>problemas concretos.</span></span>
+            <span class="lang-en">Small extensions, <span>specific problems.</span></span>
+          </h1>
+
+          <p class="lede lang-es">
+            Un catálogo abierto de herramientas de navegador. Cada una vive en su carpeta, se instala por
+            separado y explica qué hace, qué permisos necesita y qué no hace.
+          </p>
+          <p class="lede lang-en">
+            An open catalog of browser tools. Each one lives in its own folder, installs separately and
+            explains what it does, which permissions it needs and what it does not do.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#extensiones">
+              <span class="lang-es">Ver el catálogo</span>
+              <span class="lang-en">Browse the catalog</span>
+            </a>
+            <a class="btn btn-secondary" href="#anadir">
+              <span class="lang-es">Añadir una extensión</span>
+              <span class="lang-en">Add an extension</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+          </div>
+
+          <ul class="facts">
+            <li><span class="lang-es">Código MIT</span><span class="lang-en">MIT licensed</span></li>
+            <li><span class="lang-es">Sin telemetría</span><span class="lang-en">No telemetry</span></li>
+            <li><span class="lang-es">Sin build</span><span class="lang-en">No build step</span></li>
+            <li><span class="lang-es">ES / EN</span><span class="lang-en">EN / ES</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel" aria-labelledby="featured-title">
+          <div class="panel-top">
+            <img src="assets/x-focus.png" width="56" height="56" alt="">
+            <div>
+              <h2 id="featured-title">X Focus</h2>
+              <p><span class="lang-es">Solo el timeline de X.</span><span class="lang-en">Just the X timeline.</span></p>
+            </div>
+          </div>
+          <ul class="panel-list">
+            <li><span class="lang-es">Oculta las dos barras laterales.</span><span class="lang-en">Hides both sidebars.</span></li>
+            <li><span class="lang-es">Ancho al 75%, 100% o a medida.</span><span class="lang-en">75%, 100% or custom width.</span></li>
+            <li><span class="lang-es">Sin cuenta, sin backend, sin red.</span><span class="lang-en">No account, backend or network.</span></li>
+          </ul>
+          <div class="panel-foot">
+            <span class="category">X / Twitter</span>
+            <span class="category">v1.2.0</span>
+            <a class="btn btn-secondary" href="extensions/x-focus.html">
+              <span class="lang-es">Ver ficha</span><span class="lang-en">Details</span>
+            </a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="extensiones" aria-labelledby="extensions-title">
+        <div class="section-head">
+          <h2 id="extensions-title"><span class="lang-es">El catálogo</span><span class="lang-en">The catalog</span></h2>
+          <p class="lang-es">Una extensión, una carpeta, una ficha. Sin paquetes conjuntos ni dependencias entre ellas.</p>
+          <p class="lang-en">One extension, one folder, one page. No bundles and no dependencies between them.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card" id="x-focus">
+            <div class="card-top">
+              <img class="card-icon" src="assets/x-focus.png" width="52" height="52" alt="X Focus">
+              <span class="status status-live">
+                <span class="lang-es">Código abierto</span>
+                <span class="lang-en">Open source</span>
+              </span>
+            </div>
+
+            <div class="lang-es">
+              <h3>X Focus</h3>
+              <p class="tagline">Solo el timeline. El ancho que tú elijas.</p>
+              <ul class="feature-list">
+                <li>Oculta las barras laterales de X y deja la columna central.</li>
+                <li>Cada lado tiene un tirador para volver a mostrarlo.</li>
+                <li>Ancho 100% por defecto; 75%, 100% o un valor a medida con slider.</li>
+                <li>Recuerda el estado y el ancho; no lee posts ni cookies.</li>
+              </ul>
+            </div>
+            <div class="lang-en">
+              <h3>X Focus</h3>
+              <p class="tagline">Just the timeline. Your chosen width.</p>
+              <ul class="feature-list">
+                <li>Hides X sidebars and keeps the central column.</li>
+                <li>Each side has a handle to bring it back.</li>
+                <li>100% by default; 75%, 100% or a custom slider value.</li>
+                <li>Remembers state and width; never reads posts or cookies.</li>
+              </ul>
+            </div>
+
+            <div class="card-meta">
+              <span class="category">X / Twitter</span>
+              <span class="muted">Chrome 123+ · MV3 · v1.2.0</span>
+            </div>
+
+            <div class="card-actions">
+              <a class="btn btn-primary" href="extensions/x-focus.html">
+                <span class="lang-es">Ver ficha</span><span class="lang-en">Learn more</span>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/tree/main/extensions/x-focus" target="_blank" rel="noopener">
+                <span class="lang-es">Código</span><span class="lang-en">Source</span> ↗
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.2.0/x-focus-1.2.0.zip">
+                ZIP ↓
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="catalog-note">
+          <span class="lang-es"><strong>El catálogo está preparado para crecer.</strong> Cada extensión futura tendrá su carpeta, su ficha, su política de privacidad y su release. El proceso está documentado en <a href="https://github.com/SergioXp/extensions/blob/main/ADDING-EXTENSIONS.md">ADDING-EXTENSIONS.md</a>.</span>
+          <span class="lang-en"><strong>The catalog is built to grow.</strong> Every future extension gets its own folder, page, privacy policy and release. The process is documented in <a href="https://github.com/SergioXp/extensions/blob/main/ADDING-EXTENSIONS.md">ADDING-EXTENSIONS.md</a>.</span>
+        </div>
+      </section>
+
+      <section id="anadir" class="split-section" aria-labelledby="add-title">
+        <div>
+          <p class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="lang-es">Para la siguiente extensión</span>
+            <span class="lang-en">For the next extension</span>
+          </p>
+          <h2 id="add-title"><span class="lang-es">Un repositorio, muchas piezas independientes</span><span class="lang-en">One repository, many independent pieces</span></h2>
+          <p class="lang-es">
+            No hay un build común ni una tienda propia. La web es estática y el código de cada extensión se
+            puede cargar sin herramientas. Añadir una nueva es repetir una estructura, no tocar un framework.
+          </p>
+          <p class="lang-en">
+            There is no shared build or custom store. The site is static and each extension can be loaded
+            without tooling. Adding one means repeating a structure, not learning a framework.
+          </p>
+          <div class="section-actions">
+            <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/blob/main/ADDING-EXTENSIONS.md">
+              <span class="lang-es">Leer la guía</span><span class="lang-en">Read the guide</span> ↗
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/issues" target="_blank" rel="noopener">
+              <span class="lang-es">Proponer una idea</span><span class="lang-en">Suggest an idea</span> ↗
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <ol class="step-list">
+            <li><strong><span class="lang-es">Código.</span><span class="lang-en">Code.</span></strong> <span class="lang-es">La extensión vive en <span class="code-inline">extensions/&lt;slug&gt;/</span>, con su manifest y su README.</span><span class="lang-en">The extension lives in <span class="code-inline">extensions/&lt;slug&gt;/</span>, with its manifest and README.</span></li>
+            <li><strong><span class="lang-es">Ficha.</span><span class="lang-en">Page.</span></strong> <span class="lang-es">Una página en <span class="code-inline">docs/extensions/</span> y otra de privacidad en <span class="code-inline">docs/privacy/</span>.</span><span class="lang-en">A page in <span class="code-inline">docs/extensions/</span> and a privacy page in <span class="code-inline">docs/privacy/</span>.</span></li>
+            <li><strong><span class="lang-es">Release.</span><span class="lang-en">Release.</span></strong> <span class="lang-es">Tag <span class="code-inline">&lt;slug&gt;-v&lt;version&gt;</span> y ZIP limpio con el manifest en la raíz.</span><span class="lang-en">Tag <span class="code-inline">&lt;slug&gt;-v&lt;version&gt;</span> and a clean ZIP with the manifest at its root.</span></li>
+          </ol>
+          <pre class="code-block" aria-label="Estructura del repositorio">extensions/
+└── x-focus/          manifest.json, content.*, images/
+docs/
+├── index.html        este catálogo
+├── extensions/       una ficha por extensión
+└── privacy/          una política por extensión</pre>
+        </div>
+      </section>
+
+      <section class="privacy-band" id="privacidad" aria-labelledby="privacy-title">
+        <h2 id="privacy-title"><span class="lang-es">Privacidad antes que promesas</span><span class="lang-en">Privacy before promises</span></h2>
+        <p class="lang-es">
+          Cada ficha enumera sus permisos y su política. X Focus, la primera extensión del catálogo, solo
+          guarda tres valores en el almacenamiento local del navegador y no hace peticiones de red.
+        </p>
+        <p class="lang-en">
+          Every listing states its permissions and its policy. X Focus, the first extension here, only
+          stores three values in local browser storage and makes no network requests.
+        </p>
+        <div class="privacy-links">
+          <a href="privacy/x-focus.html">X Focus · <span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span></a>
+          <a href="https://github.com/SergioXp/extensions/blob/main/LICENSE" target="_blank" rel="noopener">MIT License ↗</a>
+          <a href="https://github.com/SergioXp/extensions" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Sergio González Hidalgo · <a href="https://github.com/SergioXp/extensions">Open Extensions</a></p>
+      <p class="lang-es">Proyecto personal. Sin afiliación con X Corp., Google ni otras marcas mencionadas.</p>
+      <p class="lang-en">Personal project. Not affiliated with X Corp., Google or any other mentioned brand.</p>
+    </div>
+  </footer>
+</body>
+</html>

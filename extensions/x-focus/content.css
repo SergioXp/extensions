@@ -1,0 +1,62 @@
+/*
+ * X Focus
+ * Las clases viven en <html> y solo actúan cuando existe [data-testid="primaryColumn"],
+ * para no tocar la pantalla de login ni vistas que no son el timeline.
+ */
+
+html.xf-ready.xf-hide-left header[role="banner"],
+html.xf-ready.xf-hide-right [data-testid="sidebarColumn"] {
+  display: none !important;
+}
+
+/* Al quitar una columna, el bloque completo se centra en el ancho libre. */
+html.xf-ready.xf-hide-left main[role="main"],
+html.xf-ready.xf-hide-right main[role="main"] {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  justify-content: center !important;
+}
+
+html.xf-ready.xf-hide-left main[role="main"] > div,
+html.xf-ready.xf-hide-right main[role="main"] > div,
+html.xf-ready.xf-hide-left main[role="main"] div:has(> [data-testid="primaryColumn"]),
+html.xf-ready.xf-hide-right main[role="main"] div:has(> [data-testid="primaryColumn"]) {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  justify-content: center !important;
+}
+
+/* La columna de posts conserva su ancho de lectura y se centra. */
+html.xf-ready.xf-hide-left [data-testid="primaryColumn"],
+html.xf-ready.xf-hide-right [data-testid="primaryColumn"] {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/*
+ * Ancho elegido (75%, 100%...). Se aplica con al menos un lateral oculto:
+ * el contenedor deja de estar limitado y la columna ocupa el porcentaje del espacio libre.
+ * Los ancestros se acotan con :has() a la rama que contiene la columna, no a todo main.
+ */
+html.xf-ready.xf-wide main[role="main"] div:has([data-testid="primaryColumn"]) {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+html.xf-ready.xf-wide [data-testid="primaryColumn"] {
+  flex: 0 0 var(--xf-center-width) !important;
+  width: var(--xf-center-width) !important;
+  min-width: 0 !important;
+  max-width: var(--xf-center-width) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+html.xf-ready.xf-wide [data-testid="primaryColumn"] > div,
+html.xf-ready.xf-wide [data-testid="primaryColumn"] > div > div {
+  max-width: none !important;
+}
