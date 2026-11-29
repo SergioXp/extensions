@@ -46,8 +46,8 @@
         <div>
           <p class="eyebrow">
             <span class="dot" aria-hidden="true"></span>
-            <span class="lang-es">Código abierto · Chrome y compatibles</span>
-            <span class="lang-en">Open source · Chrome and compatible browsers</span>
+            <span class="lang-es">Código abierto · Chromium y Gecko</span>
+            <span class="lang-en">Open source · Chromium and Gecko</span>
           </p>
 
           <h1 id="hero-title">
@@ -81,7 +81,7 @@
           <ul class="facts">
             <li><span class="lang-es">Código MIT</span><span class="lang-en">MIT licensed</span></li>
             <li><span class="lang-es">Sin telemetría</span><span class="lang-en">No telemetry</span></li>
-            <li><span class="lang-es">Sin build</span><span class="lang-en">No build step</span></li>
+            <li><span class="lang-es">Chromium + Gecko</span><span class="lang-en">Chromium + Gecko</span></li>
             <li><span class="lang-es">ES / EN</span><span class="lang-en">EN / ES</span></li>
           </ul>
         </div>
@@ -101,7 +101,7 @@
           </ul>
           <div class="panel-foot">
             <span class="category">X / Twitter</span>
-            <span class="category">v1.2.0</span>
+            <span class="category">v1.3.0</span>
             <a class="btn btn-secondary" href="extensions/x-focus.html">
               <span class="lang-es">Ver ficha</span><span class="lang-en">Details</span>
             </a>
@@ -149,7 +149,7 @@
 
             <div class="card-meta">
               <span class="category">X / Twitter</span>
-              <span class="muted">Chrome 123+ · MV3 · v1.2.0</span>
+              <span class="muted">Chromium 123+ · Gecko 140+ · MV3 · v1.3.0</span>
             </div>
 
             <div class="card-actions">
@@ -159,8 +159,11 @@
               <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/tree/main/extensions/x-focus" target="_blank" rel="noopener">
                 <span class="lang-es">Código</span><span class="lang-en">Source</span> ↗
               </a>
-              <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.2.0/x-focus-1.2.0.zip">
-                ZIP ↓
+              <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-chromium-1.3.0.zip">
+                Chromium ↓
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-gecko-1.3.0.zip">
+                Gecko ↓
               </a>
             </div>
           </article>
@@ -181,12 +184,12 @@
           </p>
           <h2 id="add-title"><span class="lang-es">Un repositorio, muchas piezas independientes</span><span class="lang-en">One repository, many independent pieces</span></h2>
           <p class="lang-es">
-            No hay un build común ni una tienda propia. La web es estática y el código de cada extensión se
-            puede cargar sin herramientas. Añadir una nueva es repetir una estructura, no tocar un framework.
+            No hay un build común ni una tienda propia. La web es estática y cada extensión se empaqueta por
+            motor, con un manifest independiente. Añadir una nueva es repetir una estructura, no tocar un framework.
           </p>
           <p class="lang-en">
-            There is no shared build or custom store. The site is static and each extension can be loaded
-            without tooling. Adding one means repeating a structure, not learning a framework.
+            There is no shared build or custom store. The site is static and each extension is packaged per
+            engine, with an independent manifest. Adding one means repeating a structure, not learning a framework.
           </p>
           <div class="section-actions">
             <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/blob/main/ADDING-EXTENSIONS.md">
@@ -205,7 +208,8 @@
             <li><strong><span class="lang-es">Release.</span><span class="lang-en">Release.</span></strong> <span class="lang-es">Tag <span class="code-inline">&lt;slug&gt;-v&lt;version&gt;</span> y ZIP limpio con el manifest en la raíz.</span><span class="lang-en">Tag <span class="code-inline">&lt;slug&gt;-v&lt;version&gt;</span> and a clean ZIP with the manifest at its root.</span></li>
           </ol>
           <pre class="code-block" aria-label="Estructura del repositorio">extensions/
-└── x-focus/          manifest.json, content.*, images/
+└── x-focus/          content.*, images/
+    └── manifests/    chromium.json, gecko.json
 docs/
 ├── index.html        este catálogo
 ├── extensions/       una ficha por extensión

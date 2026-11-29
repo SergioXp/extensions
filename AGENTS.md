@@ -24,7 +24,7 @@ Extensiones/
     ├── README.md
     ├── ADDING-EXTENSIONS.md       step-by-step publishing checklist
     ├── extensions/
-    │   └── x-focus/
+    │   └── x-focus/               shared source + manifests/chromium.json and gecko.json
     └── docs/                      catalog and extension pages
 ```
 
@@ -40,7 +40,7 @@ Extensiones/
 1. **One extension, one job.** A small tool with a clear promise beats a dashboard with five half-features.
 2. **No secrets in the repository.** No API keys, tokens, cookies, customer data, personal inboxes or
    `.env` values. Public repositories are public forever.
-3. **Least privilege.** Request only the Chrome permissions the extension actually uses. Explain every
+3. **Least privilege.** Request only the browser permissions the extension actually uses. Explain every
    permission in the README and on the privacy page.
 4. **No remote code.** No CDN scripts, `eval`, `new Function`, remote modules or externally hosted CSS.
    MV3 forbids it and the Chrome Web Store rejects it.
@@ -62,8 +62,9 @@ Extensiones/
 - **Slug:** lowercase, hyphenated, stable (`x-focus`, `tab-notes`, `org-audit`). It is used for the
   folder, page, assets, privacy URL and release tag.
 - **Display name:** short, specific and human. Do not imply affiliation with the platform it modifies.
-- **Version:** SemVer `MAJOR.MINOR.PATCH` in `manifest.json`; keep page, README and release in sync.
-- **Release tag:** `<slug>-v<version>` (for example `x-focus-v1.2.0`).
+- **Version:** SemVer `MAJOR.MINOR.PATCH` in every manifest; keep manifests, page, README and release
+  in sync.
+- **Release tag:** `<slug>-v<version>` (for example `x-focus-v1.3.0`).
 - **License:** MIT for this public repository unless a different license is explicitly agreed.
 - **Brand voice:** direct, calm, specific. Explain the problem and the limit. No hype, no “revolutionary”,
   no fake urgency, no claims that were not tested.
@@ -78,8 +79,10 @@ The exact files depend on the extension, but the default public structure is:
 
 ```text
 extensions/<slug>/
-├── manifest.json              required, at the root
-├── content.js                 content script, if it modifies a page
+├── manifests/
+│   ├── chromium.json          Chromium manifest, if supported
+│   └── gecko.json             Gecko manifest, if supported
+├── content.js                 shared content script, if it modifies a page
 ├── content.css                page styles, if needed
 ├── background.js              service worker, only if needed
 ├── app/                       extension-owned UI (optional)
@@ -94,7 +97,12 @@ extensions/<slug>/
 
 ### Manifest
 
-- Use MV3 and set `minimum_chrome_version` explicitly.
+- Use MV3 and set `minimum_chrome_version` explicitly in the Chromium manifest.
+- **Do not mix engines in one manifest.** If an extension supports both Chromium and Gecko, keep a
+  shared source and separate `manifests/chromium.json` and `manifests/gecko.json`. Each package must
+  contain only its own manifest: Chromium keys do not go in the Gecko build and vice versa.
+- The Gecko manifest needs `browser_specific_settings.gecko.id`, a real `strict_min_version` and the
+  AMO data-collection declaration. Use a package script to stage both variants; do not commit `dist/`.
 - Load content scripts only on the origins they need.
 - Avoid `tabs`, `scripting`, `activeTab`, `history`, `cookies` or broad host permissions unless the
   feature cannot work without them.
@@ -174,7 +182,7 @@ Every page must:
 - use semantic landmarks, a skip link and visible focus;
 - include title, description, canonical/OG basics and a local favicon;
 - use relative local links that work under `/extensions/`;
-- include the extension version, status, Chrome minimum, permissions and source link;
+- include the extension version, status, minimum version per engine, permissions and source link;
 - state if screenshots come from a demo and contain invented data;
 - avoid claims of Chrome Web Store publication until the listing exists.
 
@@ -212,18 +220,21 @@ Release checklist:
 ```bash
 # 1. Version and checks
 node --check <every js file>
-node -e "JSON.parse(require('fs').readFileSync('manifest.json','utf8'))"
+node -e "JSON.parse(require('fs').readFileSync('manifests/chromium.json','utf8'))"
+node -e "JSON.parse(require('fs').readFileSync('manifests/gecko.json','utf8'))"
 
-# 2. Clean installable ZIP, manifest at the root
-( cd extensions/<slug> && zip -rq ../../release/<slug>-<version>.zip \
-    manifest.json content.js content.css images )
+# 2. Separate packages, one manifest each, at the ZIP root
+./tools/package-browsers.sh
 
-# 3. Tag and release (only with authorization)
-gh release create <slug>-v<version> release/<slug>-<version>.zip \
+# 3. Tag and release both assets (only with authorization)
+gh release create <slug>-v<version> \
+  dist/<slug>-chromium-<version>.zip \
+  dist/<slug>-gecko-<version>.zip \
   --title "<Name> v<version>" --notes-file release/notes-<slug>-<version>.md
 ```
 
-Before publishing: verify the ZIP content, install it in a clean Chrome profile, check 404s, confirm the
+Before publishing: verify each ZIP content, install the Chromium build in a clean Chrome profile and
+load the Gecko build temporarily in Firefox/Zen, check 404s, confirm the
 privacy page is public, and wait for the Pages build to finish. After publishing: open the live page in
 a browser, check console/network errors, and verify the release asset downloads.
 
@@ -244,7 +255,7 @@ a browser, check console/network errors, and verify the release asset downloads.
 
 ## 9. Definition of done
 
-- [ ] `manifest.json` parses; version is consistent everywhere.
+- [ ] Every manifest parses; versions and browser-specific keys are consistent everywhere.
 - [ ] The extension does one thing and does it completely.
 - [ ] Permissions are minimal and documented.
 - [ ] No network, secrets, analytics or personal data unless explicitly designed and disclosed.

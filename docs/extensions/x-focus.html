@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>X Focus — solo el timeline de X, con el ancho que elijas</title>
-  <meta name="description" content="X Focus oculta las barras laterales de X, deja solo la columna central y permite ajustar su ancho. Extensión de Chrome de código abierto, sin backend ni telemetría.">
+  <meta name="description" content="X Focus oculta las barras laterales de X, deja solo la columna central y permite ajustar su ancho. Extensiones separadas para Chromium y Gecko, sin backend ni telemetría.">
   <meta property="og:title" content="X Focus — solo el timeline de X">
   <meta property="og:description" content="Oculta los laterales de X y elige el ancho del timeline. Código abierto, sin backend ni telemetría.">
   <meta property="og:type" content="article">
@@ -47,8 +47,8 @@
           <img src="../assets/x-focus.png" width="68" height="68" alt="">
           <div>
             <p class="eyebrow"><span class="dot" aria-hidden="true"></span>
-              <span class="lang-es">X / Twitter · interfaz</span>
-              <span class="lang-en">X / Twitter · interface</span>
+              <span class="lang-es">X / Twitter · Chromium + Gecko</span>
+              <span class="lang-en">X / Twitter · Chromium + Gecko</span>
             </p>
             <h1>X Focus</h1>
           </div>
@@ -58,8 +58,11 @@
         <p class="lede lang-en">Remove both X sidebars and keep only the timeline. When you need more room, choose the width: 75%, 100% or whatever works for you.</p>
 
         <div class="detail-actions">
-          <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.2.0/x-focus-1.2.0.zip">
-            <span class="lang-es">Descargar ZIP</span><span class="lang-en">Download ZIP</span> ↓
+          <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-chromium-1.3.0.zip">
+            <span class="lang-es">Descargar Chromium</span><span class="lang-en">Download Chromium</span> ↓
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-gecko-1.3.0.zip">
+            <span class="lang-es">Descargar Gecko</span><span class="lang-en">Download Gecko</span> ↓
           </a>
           <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/tree/main/extensions/x-focus" target="_blank" rel="noopener">
             <span class="lang-es">Código fuente</span><span class="lang-en">Source code</span> ↗
@@ -73,14 +76,15 @@
       <aside class="detail-side">
         <h2><span class="lang-es">La ficha, en corto</span><span class="lang-en">The short version</span></h2>
         <dl class="detail-facts">
-          <div><dt><span class="lang-es">Estado</span><span class="lang-en">Status</span></dt><dd><span class="fact-pill">v1.2.0</span></dd></div>
-          <div><dt>Chrome</dt><dd>123+ · MV3</dd></div>
+          <div><dt><span class="lang-es">Estado</span><span class="lang-en">Status</span></dt><dd><span class="fact-pill">v1.3.0</span></dd></div>
+          <div><dt>Chromium</dt><dd>123+ · MV3</dd></div>
+          <div><dt>Gecko</dt><dd>Firefox 140+ / Zen · MV3</dd></div>
           <div><dt><span class="lang-es">Categoría</span><span class="lang-en">Category</span></dt><dd>X / Twitter</dd></div>
           <div><dt><span class="lang-es">Permisos</span><span class="lang-en">Permissions</span></dt><dd><span class="code-inline">storage</span></dd></div>
           <div><dt><span class="lang-es">Red</span><span class="lang-en">Network</span></dt><dd><span class="lang-es">Ninguna</span><span class="lang-en">None</span></dd></div>
           <div><dt><span class="lang-es">Licencia</span><span class="lang-en">License</span></dt><dd>MIT</dd></div>
         </dl>
-        <p class="detail-note"><span class="lang-es">Código abierto. Todavía no está publicada en la Chrome Web Store: se instala desde el ZIP o desde el código.</span><span class="lang-en">Open source. Not on the Chrome Web Store yet: install it from the ZIP or the source.</span></p>
+        <p class="detail-note"><span class="lang-es">Código abierto. Todavía no está en una tienda: descarga el ZIP de tu motor o genera los dos paquetes desde el código. El ZIP de Gecko no está firmado.</span><span class="lang-en">Open source. Not in a store yet: download the ZIP for your engine or build both packages from source. The Gecko ZIP is unsigned.</span></p>
       </aside>
     </section>
 
@@ -133,45 +137,71 @@
     <section class="detail-section">
       <div class="lang-es">
         <h2>Instalar</h2>
-        <p>No hay build ni dependencias. Sirve cualquier Chrome de escritorio 123 o superior; también debería funcionar en navegadores basados en Chromium que acepten extensiones MV3.</p>
+        <p>Dos paquetes independientes: Chromium 123+ y Gecko (Firefox 140+ o Zen). La fuente es común, pero cada ZIP lleva solo su propio <span class="code-inline">manifest.json</span>.</p>
         <div class="detail-grid">
           <article class="detail-card">
-            <h3>Desde el ZIP</h3>
-            <p>Descarga el ZIP, descomprímelo y carga la carpeta descomprimida como extensión. El <span class="code-inline">manifest.json</span> debe quedar en la raíz de esa carpeta.</p>
+            <h3>Chromium desde el ZIP</h3>
+            <p>Descarga el ZIP de Chromium, descomprímelo y carga la carpeta en <strong>Cargar descomprimida</strong>. El <span class="code-inline">manifest.json</span> debe quedar en la raíz de esa carpeta.</p>
+          </article>
+          <article class="detail-card">
+            <h3>Gecko desde el ZIP</h3>
+            <p>Descarga el ZIP de Gecko y descomprímelo. Cárgalo como complemento temporal desde <span class="code-inline">about:debugging</span>; para una instalación permanente hay que firmarlo con AMO.</p>
           </article>
           <article class="detail-card">
             <h3>Desde el código</h3>
-            <p>Clona el repositorio y elige <span class="code-inline">extensions/x-focus/</span> en <strong>Cargar descomprimida</strong>. Recarga la extensión después de cada cambio.</p>
+            <p>Clona el repositorio y ejecuta <span class="code-inline">./tools/package-browsers.sh</span>. Genera <span class="code-inline">dist/chromium/</span> y <span class="code-inline">dist/gecko/</span>, cada uno con su manifest.</p>
           </article>
         </div>
+        <h3>Chromium</h3>
         <ol class="step-list">
           <li><span class="lang-es">Abre <span class="code-inline">chrome://extensions</span> y activa el <strong>modo de desarrollador</strong>.</span><span class="lang-en">Open <span class="code-inline">chrome://extensions</span> and enable <strong>developer mode</strong>.</span></li>
-          <li><span class="lang-es">Pulsa <strong>Cargar descomprimida</strong> y elige la carpeta que contiene el manifest.</span><span class="lang-en">Click <strong>Load unpacked</strong> and choose the folder containing the manifest.</span></li>
+          <li><span class="lang-es">Pulsa <strong>Cargar descomprimida</strong> y elige <span class="code-inline">dist/chromium/</span> o la carpeta del ZIP de Chromium.</span><span class="lang-en">Click <strong>Load unpacked</strong> and choose <span class="code-inline">dist/chromium/</span> or the Chromium ZIP folder.</span></li>
           <li><span class="lang-es">Entra en <span class="code-inline">x.com</span>. Los dos laterales aparecerán ocultos y el centro al 100%.</span><span class="lang-en">Open <span class="code-inline">x.com</span>. Both sidebars start hidden and the center at 100%.</span></li>
         </ol>
+        <h3>Gecko</h3>
+        <ol class="step-list">
+          <li><span class="lang-es">Abre <span class="code-inline">about:debugging#/runtime/this-firefox</span> en Firefox 140+ o Zen.</span><span class="lang-en">Open <span class="code-inline">about:debugging#/runtime/this-firefox</span> in Firefox 140+ or Zen.</span></li>
+          <li><span class="lang-es">Pulsa <strong>Cargar complemento temporal</strong> y elige <span class="code-inline">dist/gecko/manifest.json</span> o el manifest del ZIP de Gecko.</span><span class="lang-en">Click <strong>Load Temporary Add-on</strong> and choose <span class="code-inline">dist/gecko/manifest.json</span> or the Gecko ZIP manifest.</span></li>
+          <li><span class="lang-es">Entra en <span class="code-inline">x.com</span>. El complemento desaparece al cerrar el navegador; para conservarlo, firma el XPI con AMO.</span><span class="lang-en">Open <span class="code-inline">x.com</span>. The add-on disappears when the browser closes; sign the XPI with AMO to keep it.</span></li>
+        </ol>
         <pre class="code-block">git clone https://github.com/SergioXp/extensions.git
-# chrome://extensions → Cargar descomprimida → extensions/extensions/x-focus</pre>
+cd extensions/x-focus
+./tools/package-browsers.sh
+# Chromium: dist/chromium  ·  Gecko: dist/gecko</pre>
       </div>
       <div class="lang-en">
         <h2>Install</h2>
-        <p>No build and no dependencies. Any desktop Chrome 123+ should work; other Chromium-based browsers that accept MV3 extensions should work too.</p>
+        <p>Two independent packages: Chromium 123+ and Gecko (Firefox 140+ or Zen). The source is shared, but each ZIP carries only its own <span class="code-inline">manifest.json</span>.</p>
         <div class="detail-grid">
           <article class="detail-card">
-            <h3>From the ZIP</h3>
-            <p>Download and unzip the release, then load the unzipped folder as an extension. <span class="code-inline">manifest.json</span> must be at that folder's root.</p>
+            <h3>Chromium from the ZIP</h3>
+            <p>Download the Chromium ZIP, unzip it and load the folder with <strong>Load unpacked</strong>. <span class="code-inline">manifest.json</span> must be at that folder's root.</p>
+          </article>
+          <article class="detail-card">
+            <h3>Gecko from the ZIP</h3>
+            <p>Download and unzip the Gecko ZIP. Load it as a temporary add-on from <span class="code-inline">about:debugging</span>; permanent installation requires signing it with AMO.</p>
           </article>
           <article class="detail-card">
             <h3>From source</h3>
-            <p>Clone the repository and choose <span class="code-inline">extensions/x-focus/</span> in <strong>Load unpacked</strong>. Reload the extension after each change.</p>
+            <p>Clone the repository and run <span class="code-inline">./tools/package-browsers.sh</span>. It creates <span class="code-inline">dist/chromium/</span> and <span class="code-inline">dist/gecko/</span>, each with its own manifest.</p>
           </article>
         </div>
+        <h3>Chromium</h3>
         <ol class="step-list">
-          <li><span class="lang-es">Abre <span class="code-inline">chrome://extensions</span> y activa el <strong>modo de desarrollador</strong>.</span><span class="lang-en">Open <span class="code-inline">chrome://extensions</span> and enable <strong>developer mode</strong>.</span></li>
-          <li><span class="lang-es">Pulsa <strong>Cargar descomprimida</strong> y elige la carpeta que contiene el manifest.</span><span class="lang-en">Click <strong>Load unpacked</strong> and choose the folder containing the manifest.</span></li>
-          <li><span class="lang-es">Entra en <span class="code-inline">x.com</span>. Los dos laterales aparecerán ocultos y el centro al 100%.</span><span class="lang-en">Open <span class="code-inline">x.com</span>. Both sidebars start hidden and the center at 100%.</span></li>
+          <li><span class="lang-en">Open <span class="code-inline">chrome://extensions</span> and enable <strong>developer mode</strong>.</span></li>
+          <li><span class="lang-en">Click <strong>Load unpacked</strong> and choose <span class="code-inline">dist/chromium/</span> or the Chromium ZIP folder.</span></li>
+          <li><span class="lang-en">Open <span class="code-inline">x.com</span>. Both sidebars start hidden and the center at 100%.</span></li>
+        </ol>
+        <h3>Gecko</h3>
+        <ol class="step-list">
+          <li><span class="lang-en">Open <span class="code-inline">about:debugging#/runtime/this-firefox</span> in Firefox 140+ or Zen.</span></li>
+          <li><span class="lang-en">Click <strong>Load Temporary Add-on</strong> and choose <span class="code-inline">dist/gecko/manifest.json</span> or the Gecko ZIP manifest.</span></li>
+          <li><span class="lang-en">Open <span class="code-inline">x.com</span>. The add-on disappears when the browser closes; sign the XPI with AMO to keep it.</span></li>
         </ol>
         <pre class="code-block">git clone https://github.com/SergioXp/extensions.git
-# chrome://extensions → Load unpacked → extensions/extensions/x-focus</pre>
+cd extensions/x-focus
+./tools/package-browsers.sh
+# Chromium: dist/chromium  ·  Gecko: dist/gecko</pre>
       </div>
     </section>
 

@@ -10,29 +10,37 @@ a developer utility, a reading aid, etc.
 - **Slug:** lowercase, hyphens, no spaces (`x-focus`, `tab-notes`, `salesforce-audit`). It is used for
   the folder, page, privacy URL, asset folder and release tag.
 - **Version:** follow the `manifest.json` version and use the same value on the page and in the release.
-- **Release tag:** `<slug>-v<version>`, for example `x-focus-v1.2.0`.
+- **Release tag:** `<slug>-v<version>`, for example `x-focus-v1.3.0`.
 
 ## 2. Add the source
 
-Create `extensions/<slug>/` and put the extension at its root:
+Create `extensions/<slug>/` and keep the shared source there:
 
 ```text
 extensions/<slug>/
-├── manifest.json          required, at the root
-├── ...                    background, content scripts, app, styles
-├── README.md              what it does, install, permissions, limits
+├── manifests/
+│   ├── chromium.json      Chromium manifest
+│   └── gecko.json         Gecko manifest, when the extension supports Firefox/Zen
+├── ...                    shared background, content scripts, app, styles
+├── README.md              what it does, install for each engine, permissions, limits
 ├── PRIVACY.md             source of truth for the privacy page
 ├── TESTING.md             optional checklist for manual verification
-├── images/                icons used by the manifest
+├── images/                icons used by both manifests
 └── preview/               optional local demo, no real data
 ```
 
+If an extension only supports one engine, a single manifest is fine, but it must not contain keys for the
+other browser. For dual-engine extensions, **do not mix Chromium and Gecko keys in one manifest**: use
+`manifests/chromium.json` and `manifests/gecko.json`, and stage each package with its own manifest. The
+X Focus `tools/package-browsers.sh` is the reference implementation.
+
 Requirements:
 
-- `manifest.json` must be valid JSON, MV3 unless there is a documented reason otherwise.
+- Every manifest must be valid JSON and MV3 unless there is a documented reason otherwise.
 - Use only the permissions the extension actually needs.
 - Do not include tokens, API keys, customer data or generated `dist/` folders.
-- A README that explains installation without assuming a private environment.
+- A README that explains installation without assuming a private environment, with separate steps for
+  each engine the extension supports.
 - A privacy policy that states what is stored, what is transmitted and where it runs.
 
 ## 3. Add the catalog card
@@ -45,7 +53,7 @@ Open `docs/index.html` and add an `<article class="card">` next to the existing 
 - status (`Open source`, `Beta`, `Published`...);
 - one-line tagline;
 - four concrete features;
-- Chrome minimum, manifest version and extension version;
+- minimum version per engine, manifest version and extension version;
 - links to the detail page, source and release ZIP.
 
 Also add the extension to the catalog table in `README.md`.
@@ -74,7 +82,7 @@ Create `docs/privacy/<slug>.html` from
 - What data is stored and under which key.
 - Where it is stored (local browser, remote service, none).
 - Whether the extension makes network requests, and to which origins.
-- Which Chrome permissions it requests and why.
+- Which browser permissions it requests and why.
 - How the user can delete the data.
 - A contact route and a review date.
 
@@ -92,33 +100,37 @@ docs/assets/screenshots/<slug>/*.png       real UI or clearly labelled demo
 - Use descriptive file names (`01-timeline-100.png`), not random hashes.
 - Optimize PNGs before committing.
 
-## 7. Build a clean ZIP and release it
+## 7. Build clean ZIPs and release them
 
-The ZIP must be installable: `manifest.json` at the ZIP root, no `dist/`, no `.DS_Store`, no secrets.
+Each ZIP must be installable on its own: `manifest.json` at the ZIP root, no parent folder, no `dist/`,
+no `.DS_Store` and no secrets. Do not put both manifests in one ZIP.
 
 ```bash
 cd extensions/<slug>
-zip -r "../../release/<slug>-<version>.zip" \
-  manifest.json content.js content.css images \
-  -x "*.DS_Store" -x "__MACOSX/*"
+./tools/package-browsers.sh
+# dist/<slug>-chromium-<version>.zip
+# dist/<slug>-gecko-<version>.zip
 ```
 
-Adjust the file list to the extension. Create the release only after the source has been reviewed:
+If the extension supports only one engine, adapt the script or build a single ZIP with that manifest.
+Create the release only after the source has been reviewed:
 
 ```bash
 gh release create <slug>-v<version> \
-  "release/<slug>-<version>.zip" \
+  "dist/<slug>-chromium-<version>.zip" \
+  "dist/<slug>-gecko-<version>.zip" \
   --title "<Name> v<version>" \
   --notes "Release notes..."
 ```
 
 ## 8. Verify
 
-- [ ] `manifest.json` parses and the version matches the page and release.
+- [ ] Every manifest parses and the versions match across manifests, page and release.
 - [ ] `node --check` passes for every JavaScript file (or the project's own check).
 - [ ] The detail page loads from `docs/` with no broken asset or link.
 - [ ] The privacy page has no placeholder text and a real review date.
-- [ ] The ZIP installs in a clean Chrome profile and the extension starts.
+- [ ] The Chromium ZIP installs in a clean Chrome profile and the extension starts.
+- [ ] The Gecko ZIP loads temporarily in Firefox/Zen, or is signed for permanent distribution.
 - [ ] The catalog card and README table link to the right page and source.
 - [ ] No secrets, personal data or customer data were committed.
 - [ ] The GitHub Pages deployment from `main` / `docs` succeeded.

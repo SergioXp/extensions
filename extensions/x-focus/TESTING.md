@@ -2,7 +2,9 @@
 
 ## Antes de empezar
 
-- [ ] Chrome actualizado y la extensión `x-focus/` recargada en `chrome://extensions`.
+- [ ] Paquetes generados con `./tools/package-browsers.sh`.
+- [ ] Chromium: `dist/chromium/` recargada en `chrome://extensions`; o Gecko: `dist/gecko/` cargada
+      temporalmente desde `about:debugging` en Firefox 140+ o Zen.
 - [ ] Sesión iniciada en <https://x.com>.
 - [ ] Los dos laterales ocultos y el botón **Ancho** visible abajo.
 - [ ] El centro arranca en **100%**, sin el margen enorme a la derecha.
@@ -51,6 +53,31 @@
 - [ ] Mensajes (la columna central no debe quedar deformada).
 - [ ] Explorar / búsqueda.
 - [ ] Tema claro y oscuro.
+
+## Paquetes separados
+
+- [ ] `./tools/package-browsers.sh` termina con 0 errores y genera `dist/chromium/`, `dist/gecko/` y los
+      dos ZIPs `x-focus-chromium-<versión>.zip` y `x-focus-gecko-<versión>.zip`.
+- [ ] El `manifest.json` de Chromium no contiene `browser_specific_settings`.
+- [ ] El `manifest.json` de Gecko no contiene `minimum_chrome_version` y sí el ID `x-focus@sergioxp`.
+
+## Chromium
+
+- [ ] Abrir `chrome://extensions`, activar el modo de desarrollador y cargar `dist/chromium/`.
+- [ ] Abrir X, comprobar laterales, 75/100/Original, slider, recarga y resize.
+- [ ] Consola de DevTools sin errores de la extensión.
+
+## Gecko (Firefox / Zen)
+
+- [ ] `web-ext lint` sobre `dist/gecko/` termina con 0 errores y 0 warnings.
+- [ ] `web-ext run` con Firefox 140+ o Zen (Gecko) instala el complemento temporal sin errores. En este
+      equipo se verificó con Zen 1.24.3b en `/Applications/Zen.app/Contents/MacOS/zen`.
+- [ ] `about:debugging#/runtime/this-firefox` carga `dist/gecko/manifest.json` sin errores.
+- [ ] En `about:debugging`, la extensión aparece como temporal y con el ID `x-focus@sergioxp`.
+- [ ] Abrir X, comprobar laterales, 75/100/Original, slider, recarga y resize.
+- [ ] Consola del navegador sin errores de la extensión.
+- [ ] Cerrar y abrir el navegador: el complemento temporal desaparece (es el comportamiento esperado).
+- [ ] Si se firma con AMO, instalar el XPI firmado y repetir los puntos anteriores en un perfil limpio.
 
 ## Si algo falla
 

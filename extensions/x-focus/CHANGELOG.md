@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0 — 2026-11-29
+
+- Split the extension into independent Chromium and Gecko packages. Each one has its own manifest and
+  no longer carries keys for the other engine.
+- Added `manifests/chromium.json`, `manifests/gecko.json` and `tools/package-browsers.sh`.
+- The package script produces `x-focus-chromium-<version>.zip` and `x-focus-gecko-<version>.zip`.
+- Firefox/Gecko: added the add-on ID, minimum Firefox versions and the no-data-collection declaration.
+- Verified the temporary Gecko install with Zen 1.24.3b through `web-ext run`, using an isolated
+  headless profile.
+
 ## 1.2.0 — 2026-11-29
 
 - The center starts at **100%** when both sidebars are hidden, removing the large empty margin.
