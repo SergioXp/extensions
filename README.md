@@ -6,6 +6,7 @@ and has a page explaining what it does, which permissions it needs and what it d
 - **Site:** https://sergioxp.github.io/extensions/
 - **Source of the site:** [`docs/`](docs/)
 - **Guide for adding extensions:** [`ADDING-EXTENSIONS.md`](ADDING-EXTENSIONS.md)
+- **Agent standard:** [`AGENTS.md`](AGENTS.md)
 - **License:** MIT
 
 > Personal project. Not affiliated with, sponsored or endorsed by X Corp., Google or any other
@@ -32,6 +33,7 @@ These rules describe this repository, not a promise that every extension has the
 ```text
 extensions/
 ├── README.md
+├── AGENTS.md                  standards for agents and contributors
 ├── ADDING-EXTENSIONS.md       repeatable process for a new extension
 ├── LICENSE
 ├── extensions/
