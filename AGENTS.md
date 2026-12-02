@@ -18,6 +18,7 @@ Extensiones/
 │   ├── fastSalesforce/
 │   ├── dupelens/
 │   ├── accesslens/
+│   ├── containerlens/             Salesforce accounts + Firefox containers (Chromium + Gecko)
 │   └── salesforce-extensions/     Salesforce hub and Pages site
 └── publicas/                      Public open-source extensions + GitHub Pages
     ├── AGENTS.md                  this file
