@@ -1,11 +1,12 @@
 # Publicar X Focus en addons.mozilla.org (ficha pública, canal listed)
 
-Todo lo que pide la ficha de AMO, listo para copiar y pegar. El envío lo haces tú desde el
-Developer Hub: aquí no hay claves ni sesión de Mozilla.
+Material de la ficha de AMO. **Enviada el 3 de diciembre de 2026 y pendiente de revisión**:
+<https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/>.
 
-- Complemento: `x-focus@sergioxp` (**sin registro previo en AMO**: no hay `.xpi` firmado ni
-  `dist/signed/`, y `FIREFOX-PORT.md` §8 deja la firma como pendiente)
-- Paquete: `dist/x-focus-gecko-1.3.0.zip`
+- Complemento: `x-focus@sergioxp` (complemento **nuevo**, creado con ese envío; no hay `.xpi` firmado
+  todavía)
+- Ficha pública: <https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/> (en revisión)
+- Paquete enviado: `dist/x-focus-gecko-1.3.0.zip`
 - Política de privacidad: <https://sergioxp.github.io/extensions/privacy/x-focus.html>
 - Página de la extensión: <https://sergioxp.github.io/extensions/extensions/x-focus.html>
 
@@ -20,7 +21,7 @@ Developer Hub: aquí no hay claves ni sesión de Mozilla.
 | Política de privacidad | **Publicada** y enlazada |
 | Licencia | **MIT** (el repo `publicas` tiene `LICENSE`) |
 | Cuenta de desarrollador | **Hecha** (la misma con la que se firmaron las cuatro de Salesforce) |
-| Envío y revisión | **Pendiente: lo haces tú** (§6) |
+| Envío y revisión | **Enviada** el 3 dic 2026 · pendiente de revisión |
 
 La **1.3.0 no está consumida**: X Focus nunca se ha subido a AMO, ni listed ni unlisted, así que no hay
 que subir de parche. Si al crear el complemento AMO responde «Duplicate add-on ID found», entonces sí
@@ -189,7 +190,9 @@ unminified JavaScript.
 4. En **Describe Add-on** pon el nombre y la URL `x-focus` de §3. Rellena el resto de campos, pega las
    descripciones de §4, sube las 3 capturas y las notas de §5.
 5. Responde «none» en la declaración de datos, igual que el manifest.
-6. Envía a revisión. La ficha pública aparecerá en `https://addons.mozilla.org/firefox/addon/x-focus/`
+6. Envía a revisión. La ficha pública es
+   <https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/>: AMO añadió el sufijo
+   `-hide-sidebars` al slug, así que es esa URL y no `/x-focus/`.
    cuando se apruebe.
 
 ## 7. Después de aprobar
