@@ -67,6 +67,9 @@
           <a class="btn btn-secondary" href="https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/" target="_blank" rel="noopener">
             <span class="lang-es">Firefox (AMO, en revisión)</span><span class="lang-en">Firefox (AMO, in review)</span> ↗
           </a>
+          <a class="btn btn-secondary" href="#guia">
+            <span class="lang-es">Guía de uso</span><span class="lang-en">User guide</span>
+          </a>
           <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/tree/main/extensions/x-focus" target="_blank" rel="noopener">
             <span class="lang-es">Código fuente</span><span class="lang-en">Source code</span> ↗
           </a>
@@ -227,6 +230,99 @@ cd extensions/x-focus
           <article class="detail-card"><h3>Three local values</h3><p>The <span class="code-inline">xf-state-v1</span> key stores whether each sidebar is visible and the chosen width. Nothing else leaves the browser.</p></article>
           <article class="detail-card"><h3>Depends on X's DOM</h3><p>If X changes its <span class="code-inline">data-testid</span> values or column structure, the selectors will need an update.</p></article>
           <article class="detail-card"><h3>Tests and limits</h3><p>The local demo and <span class="code-inline">TESTING.md</span> cover 75%, 100%, Original, one open sidebar, reload and resize.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section" id="guia">
+      <div class="lang-es">
+        <h2>Guía de uso</h2>
+        <p>Instalas, entras en X y el timeline ocupa el ancho. Desde ahí todo se controla con dos tiradores y un botón. Esto es lo que hay y lo que no.</p>
+        <h3>Paso a paso</h3>
+        <ol class="step-list">
+          <li><strong>Instala la extensión</strong> desde AMO o con el ZIP de tu motor (Chromium o Gecko).</li>
+          <li><strong>Entra en <span class="code-inline">x.com</span></strong>. Al cargar, los dos laterales están ocultos y la columna central ocupa el 100%.</li>
+          <li><strong>Recupera un lateral</strong> con su tirador: <span class="code-inline">&gt;</span> a la izquierda, <span class="code-inline">&lt;</span> a la derecha. Se queda visible hasta que lo vuelvas a cerrar.</li>
+          <li><strong>Ajusta el ancho</strong> con el botón <strong>Ancho</strong>: presets 75% y 100%, o el slider de 50% a 100% para cualquier valor intermedio. Se calcula sobre el espacio libre y el bloque sigue centrado.</li>
+          <li><strong>Vuelve al original</strong> con el preset <strong>Original</strong>: X recupera su columna de 600 px centrada.</li>
+          <li><strong>Recarga o cierra el navegador</strong>: el estado de cada lateral y el ancho se guardan y se aplican solos la próxima vez.</li>
+        </ol>
+        <h3>Opciones y ajustes</h3>
+        <div class="detail-grid">
+          <article class="detail-card"><h3>Lateral izquierdo</h3><p>Navegación. Oculto por defecto; el tirador <span class="code-inline">&gt;</span> lo devuelve y <span class="code-inline">&lt;</span> lo esconde.</p></article>
+          <article class="detail-card"><h3>Lateral derecho</h3><p>Búsqueda y tendencias. Oculto por defecto; el tirador <span class="code-inline">&lt;</span> lo devuelve y <span class="code-inline">&gt;</span> lo esconde.</p></article>
+          <article class="detail-card"><h3>Ancho</h3><p>Original, 75% o 100%. Al elegir 75% o 100% aparece el slider de 50% a 100% con el valor exacto.</p></article>
+          <article class="detail-card"><h3>Con un lateral abierto</h3><p>El centro ocupa el resto del espacio y el lateral conserva su sitio. Con los dos abiertos, X vuelve a su layout normal.</p></article>
+          <article class="detail-card"><h3>Persistencia</h3><p>Tres valores en el almacenamiento local: lateral izquierdo, lateral derecho y ancho. Nada más se guarda.</p></article>
+          <article class="detail-card"><h3>Pantalla de login</h3><p>No actúa si no existe la columna central: en la pantalla de acceso de X no hay nada que ocultar.</p></article>
+        </div>
+        <h3>Qué puedes hacer y qué no</h3>
+        <div class="detail-grid">
+          <article class="detail-card guide-yes">
+            <h3>Sí puedes</h3>
+            <ul class="guide-list">
+              <li>Leer el timeline sin las dos barras laterales.</li>
+              <li>Elegir entre 75%, 100% o un porcentaje intermedio.</li>
+              <li>Recuperar cualquier lateral en un clic, sin buscar ajustes.</li>
+              <li>Volver al ancho original de X cuando quieras.</li>
+              <li>Mantener tu elección entre recargas y reinicios.</li>
+            </ul>
+          </article>
+          <article class="detail-card guide-no">
+            <h3>No hace</h3>
+            <ul class="guide-list">
+              <li>No cambia tu cuenta, tus ajustes ni lo que X te muestra.</li>
+              <li>No bloquea anuncios, ni tendencias, ni cambia el algoritmo.</li>
+              <li>No funciona si X cambia sus selectores: habrá que actualizar la extensión.</li>
+              <li>Con los dos laterales abiertos no aplica el ancho: manda el layout de X.</li>
+              <li>No envía nada a ningún servidor: no hay red, cuenta ni analítica.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+      <div class="lang-en">
+        <h2>User guide</h2>
+        <p>Install it, open X and the timeline takes the width. From there everything is two handles and one button. Here is what there is, and what there is not.</p>
+        <h3>Step by step</h3>
+        <ol class="step-list">
+          <li><strong>Install the extension</strong> from AMO or with the ZIP for your engine (Chromium or Gecko).</li>
+          <li><strong>Open <span class="code-inline">x.com</span></strong>. On load, both sidebars are hidden and the center column takes 100%.</li>
+          <li><strong>Bring a sidebar back</strong> with its handle: <span class="code-inline">&gt;</span> on the left, <span class="code-inline">&lt;</span> on the right. It stays visible until you hide it again.</li>
+          <li><strong>Set the width</strong> with the <strong>Width</strong> button: 75% and 100% presets, or the 50%–100% slider for any value in between. It is measured against the free space and the block stays centered.</li>
+          <li><strong>Go back to normal</strong> with the <strong>Original</strong> preset: X restores its 600 px column, centered.</li>
+          <li><strong>Reload or quit the browser</strong>: each sidebar's state and the width are saved and applied on their own next time.</li>
+        </ol>
+        <h3>Options and settings</h3>
+        <div class="detail-grid">
+          <article class="detail-card"><h3>Left sidebar</h3><p>Navigation. Hidden by default; the <span class="code-inline">&gt;</span> handle brings it back and <span class="code-inline">&lt;</span> hides it.</p></article>
+          <article class="detail-card"><h3>Right sidebar</h3><p>Search and trends. Hidden by default; the <span class="code-inline">&lt;</span> handle brings it back and <span class="code-inline">&gt;</span> hides it.</p></article>
+          <article class="detail-card"><h3>Width</h3><p>Original, 75% or 100%. Choosing 75% or 100% reveals the 50%–100% slider with the exact value.</p></article>
+          <article class="detail-card"><h3>One sidebar open</h3><p>The center uses the remaining space and the sidebar keeps its place. With both open, X returns to its normal layout.</p></article>
+          <article class="detail-card"><h3>Persistence</h3><p>Three values in local storage: left sidebar, right sidebar and width. Nothing else is stored.</p></article>
+          <article class="detail-card"><h3>Login screen</h3><p>It does nothing when there is no center column: on X's sign-in screen there is nothing to hide.</p></article>
+        </div>
+        <h3>What you can and cannot do</h3>
+        <div class="detail-grid">
+          <article class="detail-card guide-yes">
+            <h3>You can</h3>
+            <ul class="guide-list">
+              <li>Read the timeline without the two sidebars.</li>
+              <li>Choose 75%, 100% or any value in between.</li>
+              <li>Bring either sidebar back in one click, without hunting through settings.</li>
+              <li>Return to X's original width whenever you want.</li>
+              <li>Keep your choice across reloads and restarts.</li>
+            </ul>
+          </article>
+          <article class="detail-card guide-no">
+            <h3>It does not</h3>
+            <ul class="guide-list">
+              <li>Change your account, your settings or what X shows you.</li>
+              <li>Block ads or trends, or alter the algorithm.</li>
+              <li>Work if X changes its selectors: the extension will need an update.</li>
+              <li>Apply the width with both sidebars open: X's layout wins.</li>
+              <li>Send anything to any server: no network, account or analytics.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>

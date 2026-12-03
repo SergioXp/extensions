@@ -1203,6 +1203,35 @@ html[data-lang="en"] .lang-es {
   color: var(--ink);
 }
 
+.detail-section > h3 {
+  margin: 28px 0 4px;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+}
+
+.guide-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  font-size: 13.5px;
+}
+
+.guide-list li {
+  margin-bottom: 6px;
+}
+
+.guide-list li::marker {
+  color: var(--brand);
+}
+
+.guide-yes {
+  border-left: 3px solid var(--green);
+}
+
+.guide-no {
+  border-left: 3px solid var(--amber);
+}
+
 .code-inline {
   padding: 1px 5px;
   border: 1px solid var(--line);
