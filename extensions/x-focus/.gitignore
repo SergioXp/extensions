@@ -1,0 +1,25 @@
+# ─── Claves y artefactos de empaquetado (NUNCA subir) ──────────────
+*.pem
+*.crx
+*.crx3
+*.xpi
+*.zip
+
+# ─── Salidas de build ──────────────────────────────────────────────
+dist/
+
+# ─── Sistema y herramientas ────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+__MACOSX/
+Thumbs.db
+
+# ─── Adjuntos y metadatos del entorno local ────────────────────────
+.cloud-attachments/
+.freebuff/
+.privacy-site/
+.preview/
+node_modules/
+
+# ─── Logs ──────────────────────────────────────────────────────────
+*.log

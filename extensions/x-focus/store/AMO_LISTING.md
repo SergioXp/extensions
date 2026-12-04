@@ -1,11 +1,11 @@
 # Publicar X Focus en addons.mozilla.org (ficha pública, canal listed)
 
-Material de la ficha de AMO. **Enviada el 3 de diciembre de 2026 y pendiente de revisión**:
+Material de la ficha de AMO. **Aprobada y publicada** (verificado en AMO el 4 de diciembre de 2026):
 <https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/>.
 
 - Complemento: `x-focus@sergioxp` (complemento **nuevo**, creado con ese envío; no hay `.xpi` firmado
   todavía)
-- Ficha pública: <https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/> (en revisión)
+- Ficha pública: <https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/> (publicada)
 - Paquete enviado: `dist/x-focus-gecko-1.3.0.zip`
 - Política de privacidad: <https://sergioxp.github.io/extensions/privacy/x-focus.html>
 - Página de la extensión: <https://sergioxp.github.io/extensions/extensions/x-focus.html>
@@ -21,7 +21,7 @@ Material de la ficha de AMO. **Enviada el 3 de diciembre de 2026 y pendiente de 
 | Política de privacidad | **Publicada** y enlazada |
 | Licencia | **MIT** (el repo `publicas` tiene `LICENSE`) |
 | Cuenta de desarrollador | **Hecha** (la misma con la que se firmaron las cuatro de Salesforce) |
-| Envío y revisión | **Enviada** el 3 dic 2026 · pendiente de revisión |
+| Envío y revisión | **Aprobada y publicada** (4 dic 2026) |
 
 La **1.3.0 no está consumida**: X Focus nunca se ha subido a AMO, ni listed ni unlisted, así que no hay
 que subir de parche. Si al crear el complemento AMO responde «Duplicate add-on ID found», entonces sí

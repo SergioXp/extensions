@@ -75,7 +75,7 @@ esta versión no se ha probado en Android. Zen usa Gecko; la carga y la interfaz
 
 El complemento temporal desaparece al cerrar el navegador. Para una instalación permanente hay que
 firmarlo con AMO (listed o unlisted) o instalar una política de empresa; el ZIP de Gecko de la release es
-un paquete de desarrollo sin firmar. La ficha pública está **enviada y en revisión**
+un paquete de desarrollo sin firmar. La ficha pública está **aprobada y publicada**
 (<https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/>); cuando se apruebe se instala
 desde ahí con «Add to Firefox».
 
