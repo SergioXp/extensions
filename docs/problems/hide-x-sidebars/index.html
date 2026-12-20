@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hide X sidebars and keep only the timeline · Open Extensions</title>
+  <meta name="description" content="Hide both X sidebars and keep only the timeline, at 75%, 100% or your own width. No network requests, no tracking.">
+  <link rel="canonical" href="https://sergioxp.github.io/extensions/problems/hide-x-sidebars/">
+  <link rel="alternate" hreflang="en" href="https://sergioxp.github.io/extensions/problems/hide-x-sidebars/">
+  <link rel="alternate" hreflang="es" href="https://sergioxp.github.io/extensions/es/problems/hide-x-sidebars/">
+  <link rel="alternate" hreflang="x-default" href="https://sergioxp.github.io/extensions/problems/hide-x-sidebars/">
+  <meta property="og:title" content="Hide X sidebars and keep only the timeline">
+  <meta property="og:description" content="Hide both X sidebars and keep only the timeline, at 75%, 100% or your own width. No network requests, no tracking.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sergioxp.github.io/extensions/problems/hide-x-sidebars/">
+  <meta property="og:image" content="https://sergioxp.github.io/extensions/assets/problems/hide-x-sidebars.png">
+  <link rel="icon" href="https://sergioxp.github.io/extensions/assets/favicon-32.png" type="image/png">
+  <link rel="stylesheet" href="https://sergioxp.github.io/extensions/assets/site.css">
+  <style>
+.legal{max-width:820px;margin:0 auto;padding:28px 22px 60px;line-height:1.65}
+.legal h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:.2em 0 .4em}
+.legal h2{margin-top:1.8em;font-size:1.3rem}
+.legal ul{padding-left:1.2em}.legal li{margin:.35em 0}
+.legal .install{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
+.legal .install small{display:block;color:var(--ink-soft);margin-top:6px}
+.legal figure{margin:22px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.legal figure img{display:block;width:100%;height:auto}
+.legal figcaption{padding:10px 14px;font-size:.88rem;color:var(--ink-soft)}
+.legal .faq details{border-top:1px solid var(--line);padding:12px 0}
+.legal .faq summary{font-weight:700;cursor:pointer}
+.legal .callout{padding:14px 16px;border-radius:12px;background:var(--brand-soft);margin:18px 0}
+.legal nav.crumbs{font-size:.9rem;margin-bottom:12px}
+.legal nav.crumbs a{color:var(--brand)}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"X Focus — Hide X Sidebars","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Firefox","url":"https://sergioxp.github.io/extensions/problems/hide-x-sidebars/","image":"https://sergioxp.github.io/extensions/assets/problems/hide-x-sidebars.png","description":"Hide both X sidebars and keep only the timeline, at 75%, 100% or your own width. No network requests, no tracking.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Sergio González Hidalgo"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does X Focus read my timeline or my session?","acceptedAnswer":{"@type":"Answer","text":"No. It only changes the layout on the page. It does not read timeline content, cookies or direct messages."}},{"@type":"Question","name":"Does it make network requests?","acceptedAnswer":{"@type":"Answer","text":"No. It has no backend and no tracking. It stores your width and sidebar choice with the storage permission."}},{"@type":"Question","name":"Where can I install it?","acceptedAnswer":{"@type":"Answer","text":"On Firefox from AMO, and on Chromium browsers from the project releases or the extension page until a store listing is opened."}}]}]}</script>
+</head>
+<body>
+  <main id="main" class="legal" lang="en">
+    <nav class="crumbs"><a href="https://sergioxp.github.io/extensions/">Open Extensions</a> · <a href="https://sergioxp.github.io/extensions/#extensiones">All extensions</a></nav>
+    <article>
+      <p class="eyebrow">X Focus · Problem guide</p>
+      <h1>X without sidebars</h1>
+      <p>Hide both X sidebars and keep only the timeline, at 75%, 100% or your own width. No network requests, no tracking.</p>
+      <div class="install">
+        <a id="install-btn" class="btn btn-primary" data-chrome="https://sergioxp.github.io/extensions/extensions/x-focus.html" data-edge="https://sergioxp.github.io/extensions/extensions/x-focus.html" data-firefox="https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/" href="https://sergioxp.github.io/extensions/extensions/x-focus.html" target="_blank" rel="noopener">Install ↗</a>
+        <a class="btn btn-secondary" href="https://sergioxp.github.io/extensions/extensions/x-focus.html" target="_blank" rel="noopener">On Firefox: AMO · On Chrome/Edge: X Focus page with the release</a>
+        <small>The button detects your browser and opens the right listing: Chrome/Edge or Firefox.</small>
+      </div>
+      <h2>The problem</h2>
+      <p>The left and right sidebars of X take space that you want for the timeline. On a small screen, the timeline gets narrow and you scroll more.</p>
+      <h2>How people solve it by hand today</h2>
+      <p>Use browser zoom, hide elements with developer tools on every visit, or install a large extension that asks for broad permissions and sends network requests.</p>
+      <h2>How the extension solves it</h2>
+      <p>X Focus hides the left sidebar, the right sidebar or both, keeps the timeline at 75%, 100% or your own width and remembers your choice locally. It runs only on x.com and twitter.com, makes no network requests and collects no analytics.</p>
+      <figure>
+        <img src="https://sergioxp.github.io/extensions/assets/problems/hide-x-sidebars.png" alt="Hide X sidebars and keep only the timeline — screenshot with fictional data" loading="lazy">
+        <figcaption>Screenshot with fictional data. Read-only, no backend, no accounts and no telemetry.</figcaption>
+      </figure>
+      <h2>Frequently asked questions</h2>
+      <div class="faq"><details><summary>Does X Focus read my timeline or my session?</summary><p>No. It only changes the layout on the page. It does not read timeline content, cookies or direct messages.</p></details>
+<details><summary>Does it make network requests?</summary><p>No. It has no backend and no tracking. It stores your width and sidebar choice with the storage permission.</p></details>
+<details><summary>Where can I install it?</summary><p>On Firefox from AMO, and on Chromium browsers from the project releases or the extension page until a store listing is opened.</p></details></div>
+      <div class="callout">
+        <a href="https://sergioxp.github.io/extensions/privacy/x-focus.html">Privacy policy</a> · <a href="https://sergioxp.github.io/extensions/problems/hide-x-sidebars/">Hide X sidebars</a>
+      </div>
+      <p><a href="https://sergioxp.github.io/extensions/#extensiones">← All extensions</a></p>
+    </article>
+  </main>
+  <script>
+  (function () {
+    var btn = document.getElementById('install-btn');
+    if (!btn) return;
+    var ua = navigator.userAgent || '';
+    var browser = /Firefox\//.test(ua) ? 'firefox' : (/Edg\//.test(ua) ? 'edge' : 'chrome');
+    var url = btn.getAttribute('data-' + browser) || btn.getAttribute('data-chrome');
+    btn.href = url;
+    var lang = document.documentElement.lang === 'es' ? 'es' : 'en';
+    var names = { chrome: 'Chrome', edge: 'Edge', firefox: 'Firefox' };
+    btn.textContent = (lang === 'es' ? 'Instalar en ' : 'Install on ') + names[browser] + ' ↗';
+  })();
+  </script>
+</body>
+</html>
