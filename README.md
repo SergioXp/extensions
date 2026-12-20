@@ -92,7 +92,7 @@ The Gecko asset is unsigned: use it as a temporary add-on or sign it with AMO fo
 
 ## Privacy
 
-X Focus stores only sidebar visibility and width in local browser storage; it makes no network requests.
+X Focus stores only local preferences (sidebar visibility, width and local UI notices) in browser storage; it makes no network requests and collects no data.
 See the [X Focus policy](https://sergioxp.github.io/extensions/privacy/x-focus.html).
 
 ## License
