@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "X Focus — Ocultar barras de X"
+  },
+  "extNameShort": {
+    "message": "X Focus — Ocultar barras de X"
+  },
+  "extDescription": {
+    "message": "Oculta las dos barras laterales de X y deja solo el timeline, al 75 %, 100 % o el ancho que elijas. Sin red ni rastreo."
+  },
+  "extDescriptionGecko": {
+    "message": "Oculta las dos barras laterales de X y deja solo el timeline, al 75 %, 100 % o el ancho que elijas. Sin red ni rastreo."
+  }
+}

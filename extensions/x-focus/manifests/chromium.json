@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "X Focus — Hide Sidebars",
-  "version": "1.3.0",
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "version": "1.3.1",
   "minimum_chrome_version": "123",
-  "description": "Hide X's sidebars and keep only the timeline. Toggle each side and choose the feed width: original, 75%, 100% or custom.",
+  "description": "__MSG_extDescription__",
   "icons": {
     "16": "images/icon-16.png",
     "24": "images/icon-24.png",
@@ -14,6 +15,9 @@
   "permissions": [
     "storage"
   ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
     {
       "matches": [
@@ -26,6 +30,7 @@
         "content.css"
       ],
       "js": [
+        "growth.js",
         "content.js"
       ],
       "run_at": "document_start"

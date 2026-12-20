@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 — 2026-12-20
+- Added a short first-install onboarding (once), a review prompt after a value moment or the third session (once, with "Don't show again" and a store link chosen by browser), a "More tools" section and support links in settings/help, and a What's new page that only opens for major or minor updates.
+- Added localised name and description in English and Spanish (`_locales/en/messages.json`, `_locales/es/messages.json`) for Chromium and Gecko.
+- No new permissions, no telemetry, no backend and no new network calls.
+
 ## 1.3.0 — 2026-11-29
 
 - Split the extension into independent Chromium and Gecko packages. Each one has its own manifest and

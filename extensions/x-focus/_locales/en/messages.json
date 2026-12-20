@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "X Focus — Hide X Sidebars"
+  },
+  "extNameShort": {
+    "message": "X Focus — Hide X Sidebars"
+  },
+  "extDescription": {
+    "message": "Hide both X sidebars and keep only the timeline, at 75%, 100% or your own width. No network requests, no tracking."
+  },
+  "extDescriptionGecko": {
+    "message": "Hide both X sidebars and keep only the timeline, at 75%, 100% or your own width. No network requests, no tracking."
+  }
+}

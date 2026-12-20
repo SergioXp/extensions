@@ -152,12 +152,14 @@
     state[side] = !state[side];
     apply();
     save();
+    if (globalThis.ExtGrowth) globalThis.ExtGrowth.value('layout');
   }
 
   function setWidth(value) {
     state.width = normalizeWidth(value);
     apply();
     save();
+    if (globalThis.ExtGrowth) globalThis.ExtGrowth.value('width');
   }
 
   function setMenu(open) {
@@ -241,7 +243,14 @@
     hint = document.createElement('p');
     hint.className = 'xf-hint';
 
-    panel.append(title, options, rangeRow, hint);
+    const hubLink = document.createElement('a');
+    hubLink.className = 'xf-hub-link';
+    hubLink.href = 'https://sergioxp.github.io/extensions/';
+    hubLink.target = '_blank';
+    hubLink.rel = 'noopener';
+    hubLink.textContent = String(navigator.language || '').toLowerCase().startsWith('es') ? 'Más extensiones ↗' : 'More tools ↗';
+
+    panel.append(title, options, rangeRow, hint, hubLink);
     return panel;
   }
 
@@ -412,6 +421,17 @@
         font-weight: 400;
         line-height: 1.4;
       }
+      .xf-hub-link {
+        display: block;
+        margin-top: 10px;
+        padding-top: 8px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        color: #8b98a5;
+        font-size: 10px;
+        font-weight: 500;
+        text-decoration: none;
+      }
+      .xf-hub-link:hover { color: #e7e9ea; text-decoration: underline; }
       @media (max-width: 700px) {
         .xf-button {
           width: 20px;
@@ -502,6 +522,7 @@
     apply();
     syncLayout();
     load();
+    if (globalThis.ExtGrowth) globalThis.ExtGrowth.trackSession();
 
     const observer = new MutationObserver(scheduleSync);
     observer.observe(root, { childList: true, subtree: true });

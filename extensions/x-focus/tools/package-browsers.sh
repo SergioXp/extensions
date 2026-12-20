@@ -39,6 +39,8 @@ stage() {
   local manifest="$2"
   cp "$manifest" "$target/manifest.json"
   cp content.js content.css "$target/"
+  cp background.js growth.js onboarding.html whats-new.html "$target/"
+  cp -R _locales "$target/"
   cp images/icon-*.png "$target/images/"
 }
 
@@ -89,7 +91,7 @@ check_zip() {
   local mode="$2"
   local listing
   listing="$(unzip -Z1 "$archive")"
-  for required in manifest.json content.js content.css images/icon-16.png images/icon-128.png; do
+  for required in manifest.json background.js content.js content.css growth.js onboarding.html whats-new.html _locales/en/messages.json images/icon-16.png images/icon-128.png; do
     if ! grep -qxF "$required" <<< "$listing"; then
       echo "Falta $required dentro de $archive" >&2
       exit 1

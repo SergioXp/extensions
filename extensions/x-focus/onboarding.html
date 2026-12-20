@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X Focus — First steps / Primeros pasos</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f7fb;--surface:#fff;--ink:#10243d;--soft:#4a6078;--line:#dbe5f0;--accent:#0176d3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1520;--surface:#122130;--ink:#edf5fc;--soft:#b7c8d8;--line:#263b4f;--accent:#57a9ee}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 40px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:18px}.top img{width:56px;height:56px;border-radius:14px}
+.top h1{margin:0;font-size:22px;letter-spacing:-.01em}.top p{margin:2px 0 0;color:var(--soft);font-size:14px}
+.ghost{margin-left:auto;border:1px solid var(--line);background:var(--surface);color:var(--soft);border-radius:8px;padding:6px 10px;font:600 12px/1 inherit;cursor:pointer}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px;box-shadow:0 8px 24px rgba(16,36,61,.05)}
+.card h2{margin:0 0 6px;font-size:15px}.card p,.card li{color:var(--soft);font-size:14px}.card p{margin:0}.card ol{margin:4px 0 0;padding-left:20px;display:grid;gap:4px}
+.links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:4px}.links a{color:var(--accent);font-weight:600;text-decoration:none}.links a:hover{text-decoration:underline}
+.note{color:var(--soft);font-size:12.5px;margin:14px 2px 0}
+.what{list-style:none;padding:0;margin:0;display:grid;gap:8px}.what li{padding-left:16px;position:relative;color:var(--soft);font-size:14px}
+.what li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.badge{display:inline-block;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);font-size:11px;font-weight:700;border-radius:999px;padding:3px 8px;margin-bottom:8px}
+</style>
+</head>
+<body data-growth-page="onboarding">
+<main class="wrap">
+  <header class="top">
+    <img src="images/icon-128.png" width="56" height="56" alt="">
+    <div>
+      <h1>X Focus</h1>
+      <p><span data-g-lang="en">Hide both X sidebars and keep only the timeline.</span><span data-g-lang="es">Oculta las dos barras laterales de X y deja solo el timeline.</span></p>
+    </div>
+    <button class="ghost" type="button" data-g-lang-toggle>ES</button>
+  </header>
+
+  <section class="card">
+    <h2><span data-g-lang="en">What it does</span><span data-g-lang="es">Qué hace</span></h2>
+    <p data-g-lang="en">X Focus hides both X sidebars and keeps only the central timeline, at 100% width by default, 75% or a width you choose. Each side has a handle to bring it back.</p>
+    <p data-g-lang="es">X Focus oculta las dos barras laterales de X y deja solo la columna central, al 100 % de ancho por defecto, al 75 % o en el ancho que elijas. Cada lado tiene un tirador para volver a mostrarlo.</p>
+  </section>
+
+  <section class="card">
+    <h2><span data-g-lang="en">How to open it</span><span data-g-lang="es">Cómo se abre</span></h2>
+    <ol data-g-lang="en"><li>Open x.com. Both sidebars are hidden automatically.</li><li>Use the handles on each edge to show or hide a side.</li><li>Use the Width button at the bottom to change the column.</li></ol>
+    <ol data-g-lang="es"><li>Abre x.com. Las dos barras laterales se ocultan automáticamente.</li><li>Usa los tiradores de cada borde para mostrar u ocultar un lateral.</li><li>Usa el botón Ancho de abajo para cambiar la columna.</li></ol>
+  </section>
+
+  <section class="card">
+    <h2><span data-g-lang="en">Permission it will ask for, and why</span><span data-g-lang="es">Permiso que pedirá y por qué</span></h2>
+    <p data-g-lang="en">Only storage, to remember which sidebars are hidden and the column width. It asks for no access to posts, messages, cookies or accounts, makes no network requests and has no analytics.</p>
+    <p data-g-lang="es">Solo storage, para recordar qué barras laterales están ocultas y el ancho de la columna. No pide acceso a publicaciones, mensajes, cookies ni cuentas, no hace peticiones de red y no tiene analítica.</p>
+  </section>
+
+  <section class="card">
+    <h2><span data-g-lang="en">Links</span><span data-g-lang="es">Enlaces</span></h2>
+    <div class="links">
+      <a href="https://sergioxp.github.io/extensions/" target="_blank" rel="noopener"><span data-g-lang="en">Landing page ↗</span><span data-g-lang="es">Página del proyecto ↗</span></a>
+      <a href="https://sergioxp.github.io/extensions/privacy/x-focus.html" target="_blank" rel="noopener"><span data-g-lang="en">Privacy policy ↗</span><span data-g-lang="es">Política de privacidad ↗</span></a>
+      <a href="https://github.com/SergioXp/extensions/issues" target="_blank" rel="noopener"><span data-g-lang="en">Support issues ↗</span><span data-g-lang="es">Incidencias y soporte ↗</span></a>
+      <a href="mailto:sergiogonzalezhidalgo@gmail.com"><span data-g-lang="en">Email support ↗</span><span data-g-lang="es">Escribir a soporte ↗</span></a>
+    </div>
+  </section>
+
+  <p class="note">
+    <span data-g-lang="en">This page appears once after install. You can open it again from the help or settings section. No data leaves your browser.</span>
+    <span data-g-lang="es">Esta página aparece una sola vez al instalar. Puedes abrirla de nuevo desde la ayuda o los ajustes. Ningún dato sale de tu navegador.</span>
+  </p>
+</main>
+<script src="growth.js"></script>
+</body>
+</html>

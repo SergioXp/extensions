@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X Focus — What's new / Novedades</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f7fb;--surface:#fff;--ink:#10243d;--soft:#4a6078;--line:#dbe5f0;--accent:#0176d3}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1520;--surface:#122130;--ink:#edf5fc;--soft:#b7c8d8;--line:#263b4f;--accent:#57a9ee}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 40px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:18px}.top img{width:56px;height:56px;border-radius:14px}
+.top h1{margin:0;font-size:22px;letter-spacing:-.01em}.top p{margin:2px 0 0;color:var(--soft);font-size:14px}
+.ghost{margin-left:auto;border:1px solid var(--line);background:var(--surface);color:var(--soft);border-radius:8px;padding:6px 10px;font:600 12px/1 inherit;cursor:pointer}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px;box-shadow:0 8px 24px rgba(16,36,61,.05)}
+.card h2{margin:0 0 6px;font-size:15px}.card p,.card li{color:var(--soft);font-size:14px}.card p{margin:0}.card ol{margin:4px 0 0;padding-left:20px;display:grid;gap:4px}
+.links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:4px}.links a{color:var(--accent);font-weight:600;text-decoration:none}.links a:hover{text-decoration:underline}
+.note{color:var(--soft);font-size:12.5px;margin:14px 2px 0}
+.what{list-style:none;padding:0;margin:0;display:grid;gap:8px}.what li{padding-left:16px;position:relative;color:var(--soft);font-size:14px}
+.what li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.badge{display:inline-block;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);font-size:11px;font-weight:700;border-radius:999px;padding:3px 8px;margin-bottom:8px}
+</style>
+</head>
+<body data-growth-page="whats-new">
+<main class="wrap">
+  <header class="top">
+    <img src="images/icon-128.png" width="56" height="56" alt="">
+    <div>
+      <h1><span data-g-lang="en">What's new</span><span data-g-lang="es">Novedades</span></h1>
+      <p>X Focus · <span data-g-lang="en">major changes only</span><span data-g-lang="es">solo cambios mayores</span></p>
+    </div>
+    <button class="ghost" type="button" data-g-lang-toggle>ES</button>
+  </header>
+
+  <section class="card">
+    <span class="badge">1.3</span>
+    <h2><span data-g-lang="en">Highlights</span><span data-g-lang="es">Lo importante</span></h2>
+    <ul class="what" data-g-lang="en"><li>Separate Chromium and Gecko packages, each with its own manifest.</li><li>75%, 100% or custom width with both sidebars hidden, plus one handle per side.</li></ul>
+    <ul class="what" data-g-lang="es"><li>Paquetes separados para Chromium y Gecko, cada uno con su propio manifest.</li><li>Ancho del 75 %, 100 % o a medida con las dos barras ocultas, y un tirador por lado.</li></ul>
+  </section>
+
+  <section class="card">
+    <h2><span data-g-lang="en">Why you are seeing this page</span><span data-g-lang="es">Por qué ves esta página</span></h2>
+    <p data-g-lang="en">It opens only after a major or minor version update. Patch updates never open it. You can also open it from the help or settings section.</p>
+    <p data-g-lang="es">Solo se abre tras una actualización de versión mayor o menor. Los parches nunca la abren. También puedes abrirla desde la ayuda o los ajustes.</p>
+  </section>
+
+  <section class="card">
+    <h2><span data-g-lang="en">More</span><span data-g-lang="es">Más</span></h2>
+    <div class="links">
+      <a href="https://sergioxp.github.io/extensions/" target="_blank" rel="noopener"><span data-g-lang="en">Landing page ↗</span><span data-g-lang="es">Página del proyecto ↗</span></a>
+      <a href="https://sergioxp.github.io/extensions/privacy/x-focus.html" target="_blank" rel="noopener"><span data-g-lang="en">Privacy policy ↗</span><span data-g-lang="es">Política de privacidad ↗</span></a>
+      <a href="onboarding.html"><span data-g-lang="en">First steps ↗</span><span data-g-lang="es">Primeros pasos ↗</span></a>
+    </div>
+  </section>
+</main>
+<script src="growth.js"></script>
+</body>
+</html>
