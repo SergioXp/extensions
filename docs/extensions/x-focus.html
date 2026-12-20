@@ -59,15 +59,16 @@
         <p class="lede lang-en">Remove both X sidebars and keep only the timeline. When you need more room, choose the width: 75%, 100% or whatever works for you.</p>
 
         <div class="detail-actions">
-          <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-chromium-1.3.0.zip">
-            <span class="lang-es">Descargar Chromium</span><span class="lang-en">Download Chromium</span> ↓
-          </a>
-          <a class="btn btn-secondary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-gecko-1.3.0.zip">
-            <span class="lang-es">Descargar Gecko</span><span class="lang-en">Download Gecko</span> ↓
+          <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-chromium-1.3.0.zip" target="_blank" rel="noopener">
+            <span class="lang-es">Chrome · ZIP</span><span class="lang-en">Chrome · ZIP</span> ↓
           </a>
           <a class="btn btn-secondary" href="https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/" target="_blank" rel="noopener">
-            <span class="lang-es">Firefox (AMO, en revisión)</span><span class="lang-en">Firefox (AMO, in review)</span> ↗
+            <span class="lang-es">Firefox (AMO)</span><span class="lang-en">Firefox (AMO)</span> ↗
           </a>
+          <!-- EDGE_PLACEHOLDER: cuando Microsoft apruebe la ficha de Edge, sustituye data-edge-url-placeholder por la URL pública y convierte este span en un enlace <a class="btn btn-secondary" href="URL" target="_blank" rel="noopener">Edge ↗</a>. -->
+          <span class="btn btn-secondary" aria-disabled="true" data-edge-url-placeholder="https://microsoftedge.microsoft.com/addons/detail/PENDIENTE_FICHA_EDGE_X_FOCUS">
+            <span class="lang-es">Edge · próximamente</span><span class="lang-en">Edge · coming soon</span>
+          </span>
           <a class="btn btn-secondary" href="#guia">
             <span class="lang-es">Guía de uso</span><span class="lang-en">User guide</span>
           </a>
@@ -91,7 +92,7 @@
           <div><dt><span class="lang-es">Red</span><span class="lang-en">Network</span></dt><dd><span class="lang-es">Ninguna</span><span class="lang-en">None</span></dd></div>
           <div><dt><span class="lang-es">Licencia</span><span class="lang-en">License</span></dt><dd>MIT</dd></div>
         </dl>
-        <p class="detail-note"><span class="lang-es">Código abierto. Todavía no está en una tienda: descarga el ZIP de tu motor o genera los dos paquetes desde el código. El ZIP de Gecko no está firmado.</span><span class="lang-en">Open source. Not in a store yet: download the ZIP for your engine or build both packages from source. The Gecko ZIP is unsigned.</span></p>
+        <p class="detail-note"><span class="lang-es">Publicada en Firefox (AMO). El ZIP de Chromium sigue en GitHub Releases y la ficha de Edge está pendiente de aprobación. El ZIP de Gecko no está firmado.</span><span class="lang-en">Live on Firefox (AMO). The Chromium ZIP stays on GitHub Releases and the Edge listing is pending approval. The Gecko ZIP is unsigned.</span></p>
       </aside>
     </section>
 
@@ -153,6 +154,7 @@
           <article class="detail-card">
             <h3>Gecko desde el ZIP</h3>
             <p>Descarga el ZIP de Gecko y descomprímelo. Cárgalo como complemento temporal desde <span class="code-inline">about:debugging</span>; para una instalación permanente hay que firmarlo con AMO.</p>
+            <p><a href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-gecko-1.3.0.zip">Descargar ZIP de Gecko ↓</a></p>
           </article>
           <article class="detail-card">
             <h3>Desde el código</h3>
@@ -187,6 +189,7 @@ cd extensions/x-focus
           <article class="detail-card">
             <h3>Gecko from the ZIP</h3>
             <p>Download and unzip the Gecko ZIP. Load it as a temporary add-on from <span class="code-inline">about:debugging</span>; permanent installation requires signing it with AMO.</p>
+            <p><a href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-gecko-1.3.0.zip">Download Gecko ZIP ↓</a></p>
           </article>
           <article class="detail-card">
             <h3>From source</h3>

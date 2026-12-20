@@ -42,9 +42,11 @@
       <h1>X sin barras laterales</h1>
       <p>Oculta las dos barras laterales de X y deja solo el timeline, al 75 %, 100 % o el ancho que elijas. Sin peticiones de red ni rastreo.</p>
       <div class="install">
-        <a id="install-btn" class="btn btn-primary" data-chrome="https://sergioxp.github.io/extensions/extensions/x-focus.html" data-edge="https://sergioxp.github.io/extensions/extensions/x-focus.html" data-firefox="https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/" href="https://sergioxp.github.io/extensions/extensions/x-focus.html" target="_blank" rel="noopener">Instalar ↗</a>
-        <a class="btn btn-secondary" href="https://sergioxp.github.io/extensions/extensions/x-focus.html" target="_blank" rel="noopener">En Firefox: AMO · En Chrome/Edge: página de X Focus con la release</a>
-        <small>El botón detecta tu navegador y abre la ficha correcta: Chrome/Edge o Firefox.</small>
+        <a class="btn btn-primary" href="https://github.com/SergioXp/extensions/releases/download/x-focus-v1.3.0/x-focus-chromium-1.3.0.zip" target="_blank" rel="noopener">Chrome · ZIP ↓</a>
+        <a class="btn btn-secondary" href="https://addons.mozilla.org/es-ES/firefox/addon/x-focus-hide-sidebars/" target="_blank" rel="noopener">Firefox (AMO) ↗</a>
+        <!-- EDGE_PLACEHOLDER: cuando Microsoft apruebe la ficha de Edge, sustituye data-edge-url-placeholder por la URL pública y convierte este span en un enlace <a class="btn btn-secondary" href="URL" target="_blank" rel="noopener">Edge ↗</a>. -->
+        <span class="btn btn-secondary" aria-disabled="true" data-edge-url-placeholder="https://microsoftedge.microsoft.com/addons/detail/PENDIENTE_FICHA_EDGE_X_FOCUS">Edge · próximamente</span>
+        <small>Botones directos por navegador. Chrome usa el ZIP de GitHub Releases; la ficha de Edge se enlazará cuando Microsoft la apruebe.</small>
       </div>
       <h2>El problema</h2>
       <p>Las barras laterales izquierda y derecha de X ocupan espacio que quieres para el timeline. En una pantalla pequeña, el timeline se estrecha y tienes que hacer más scroll.</p>
@@ -66,18 +68,5 @@
       <p><a href="https://sergioxp.github.io/extensions/#extensiones">← Todas las extensiones</a></p>
     </article>
   </main>
-  <script>
-  (function () {
-    var btn = document.getElementById('install-btn');
-    if (!btn) return;
-    var ua = navigator.userAgent || '';
-    var browser = /Firefox\//.test(ua) ? 'firefox' : (/Edg\//.test(ua) ? 'edge' : 'chrome');
-    var url = btn.getAttribute('data-' + browser) || btn.getAttribute('data-chrome');
-    btn.href = url;
-    var lang = document.documentElement.lang === 'es' ? 'es' : 'en';
-    var names = { chrome: 'Chrome', edge: 'Edge', firefox: 'Firefox' };
-    btn.textContent = (lang === 'es' ? 'Instalar en ' : 'Install on ') + names[browser] + ' ↗';
-  })();
-  </script>
 </body>
 </html>
