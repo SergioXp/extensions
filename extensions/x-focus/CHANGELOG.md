@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2 — 2026-12-21
+- Added a permanent "☕ Support the project" / "☕ Apoyar el proyecto" link to Ko-fi at the bottom of the width settings menu, opened in a new tab.
+- Donations are optional: no popups, no install notices and no new requests; no new permissions, no telemetry and no tracking parameters. All features stay free and complete.
+
 ## 1.3.1 — 2026-12-20
 - Added a short first-install onboarding (once), a review prompt after a value moment or the third session (once, with "Don't show again" and a store link chosen by browser), a "More tools" section and support links in settings/help, and a What's new page that only opens for major or minor updates.
 - Added localised name and description in English and Spanish (`_locales/en/messages.json`, `_locales/es/messages.json`) for Chromium and Gecko.

@@ -243,14 +243,26 @@
     hint = document.createElement('p');
     hint.className = 'xf-hint';
 
+    const isEs = String(navigator.language || '').toLowerCase().startsWith('es');
+    const links = document.createElement('div');
+    links.className = 'xf-links';
+
     const hubLink = document.createElement('a');
-    hubLink.className = 'xf-hub-link';
+    hubLink.className = 'xf-link';
     hubLink.href = 'https://sergioxp.github.io/extensions/';
     hubLink.target = '_blank';
     hubLink.rel = 'noopener';
-    hubLink.textContent = String(navigator.language || '').toLowerCase().startsWith('es') ? 'Más extensiones ↗' : 'More tools ↗';
+    hubLink.textContent = isEs ? 'Más extensiones ↗' : 'More tools ↗';
 
-    panel.append(title, options, rangeRow, hint, hubLink);
+    const supportLink = document.createElement('a');
+    supportLink.className = 'xf-link';
+    supportLink.href = 'https://ko-fi.com/sergioxp';
+    supportLink.target = '_blank';
+    supportLink.rel = 'noopener';
+    supportLink.textContent = isEs ? '☕ Apoyar el proyecto' : '☕ Support the project';
+
+    links.append(hubLink, supportLink);
+    panel.append(title, options, rangeRow, hint, links);
     return panel;
   }
 
@@ -421,17 +433,22 @@
         font-weight: 400;
         line-height: 1.4;
       }
-      .xf-hub-link {
-        display: block;
+      .xf-links {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
         margin-top: 10px;
         padding-top: 8px;
         border-top: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .xf-link {
         color: #8b98a5;
         font-size: 10px;
         font-weight: 500;
+        line-height: 1.3;
         text-decoration: none;
       }
-      .xf-hub-link:hover { color: #e7e9ea; text-decoration: underline; }
+      .xf-link:hover { color: #e7e9ea; text-decoration: underline; }
       @media (max-width: 700px) {
         .xf-button {
           width: 20px;

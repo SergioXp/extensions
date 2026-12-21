@@ -1,6 +1,6 @@
 # X Focus — Hide Sidebars
 
-**Versión:** 1.3.0 · Extensiones separadas para **Chromium** y **Gecko**.
+**Versión:** 1.3.2 · Extensiones separadas para **Chromium** y **Gecko**.
 
 Deja **solo la columna central de X** y esconde las dos barras laterales. Cada lado tiene un tirador con
 una flecha para volver a mostrarlo; al principio ambos están ocultos y la columna ocupa el **100%** del
@@ -45,8 +45,8 @@ El script de empaquetado genera dos carpetas y dos ZIPs independientes:
 ```text
 dist/chromium/                         → cargar en Chrome/Chromium
 dist/gecko/                            → cargar en Firefox/Zen
-dist/x-focus-chromium-1.3.0.zip
-dist/x-focus-gecko-1.3.0.zip
+dist/x-focus-chromium-1.3.2.zip
+dist/x-focus-gecko-1.3.2.zip
 ```
 
 No hay un `manifest.json` mezclado en la raíz: la raíz es la fuente compartida y los paquetes se generan
